@@ -3,16 +3,16 @@
 Fecha: 2026-11-30. Fuente: weekly-2026-11-30.json (sin errores). Entre paréntesis, la semana anterior.
 
 ## Cinco líneas
-1. Únicos del sitio +157% (5,881 contra 2,288) por Gift (4,668 vistas, 39.5% del total) e Instagram (3,019 referidos); el CVR cae a 6.95% (14.07%).
+1. Únicos del sitio +169% (5,881 contra 2,183) por Gift (4,668 vistas, 39.5% del total) e Instagram (3,019 referidos); el CVR cae a 6.97% (13.70%).
 2. Gift: 259 de 272 vistas al checkout llegaron del 27 al 30-nov y esos días hubo 0 pagadas; las 3 pagadas ($169.97) son del 17 y 26-nov.
 3. Google 28 d: 6,981 clics (+42% contra 4,910), posición 9.4 (10.3); los últimos 7 días bajan 21% contra los 7 previos (1,673 contra 2,111).
 4. Webpromo landing-kinedu: 516 llegaron, 106 correos, 22 iniciaron, 4 pagadas, $272.18 (-30% contra $389.24).
-5. Masterclasses 14 d: 404 visitantes, 11 checkouts (-45%), 0 compras; Clarity: errores de script en 3.97% de sesiones (600), 4.44% en móvil.
+5. Masterclasses 14 d: 404 visitantes, 11 checkouts (-45%), 0 compras; Clarity: errores de script en 3.95% de sesiones (598), contra 4.35% (393) hace una semana.
 
 ## Embudo (esta semana, antes)
 | Área | Llegar | Interesarse | Tocar un CTA | Empezar en webpromo | Pagar |
 |---|---|---|---|---|---|
-| Sitio (7 d) | 5,881 únicos (2,288) | 11,815 vistas (10,122) | 409 conversiones (322) | 516 llegaron (560) | 4 pagadas, $272.18 (5, $389.24) |
+| Sitio (7 d) | 5,881 únicos (2,183) | 11,827 vistas (9,373) | 410 conversiones (299) | 516 llegaron (560) | 4 pagadas, $272.18 (5, $389.24) |
 | Webpromo landing-kinedu (7 d) | 516 llegaron (560) | 106 correos (119) | n/d | 22 iniciaron (25) | 4 pagadas (5) |
 | Webpromo assessment-landing | 32 llegaron (37) | 2 correos (n/d) | n/d | 0 iniciaron | 0 pagadas |
 | Webpromo assessment-meta | 0 llegaron | 0 correos | n/d | 0 iniciaron | 0 pagadas |
@@ -52,18 +52,20 @@ Fecha: 2026-11-30. Fuente: weekly-2026-11-30.json (sin errores). Entre paréntes
 | Compras | 0 | 1 | n/d |
 | Ingreso 14 d | $0 | $34.99 | -100% |
 
-## Clarity (3 d contra pull del 9-nov)
-| Métrica | Hoy | 9-nov | Cambio |
+## Clarity (3 d contra pull del 23-nov, también de 3 d)
+| Métrica | Hoy | 23-nov | Cambio |
 |---|---|---|---|
-| Sesiones (3 días) | 12,530 | 5,919 | +112% |
-| Bots excluidos | 1,695 | 864 | n/a |
-| Clics muertos | 1.99% (560) | 3.51% (537) | -1.52 pp |
-| Rage clicks | 0.02% (7) | 0.12% (100) | -0.10 pp |
-| Quick backs | 0.53% (95) | 0.93% (66) | -0.40 pp |
-| Errores de script | 3.97% (600) | 2.79% (187) | +1.18 pp |
-| Scroll promedio | 50.6% | 65.0% | -14.4 pp |
-| Tiempo total / activo | 62 s / 18 s | 77 s / 28 s | -15 s / -10 s |
-| Páginas por sesión | 1.13 | 1.18 | -0.05 |
+| Sesiones (3 días) | 12,530 | 7,815 | +60% |
+| Bots excluidos | 1,696 | 1,028 | n/a |
+| Clics muertos | 1.99% (560) | 2.75% (471) | -0.76 pp |
+| Rage clicks | 0.02% (7) | 0.04% (5) | -0.02 pp |
+| Quick backs | 0.53% (95) | 0.61% (69) | -0.08 pp |
+| Errores de script | 3.95% (598) | 4.35% (393) | -0.40 pp |
+| Scroll promedio | 50.7% | 67.2% | -16.5 pp |
+| Tiempo total / activo | 62 s / 18 s | 65 s / 25 s | -3 s / -7 s |
+| Páginas por sesión | 1.13 | 1.15 | -0.02 |
+
+Móvil 88% de las sesiones (11,079): scroll 52.1%, errores 4.42%. PC 1,376: scroll 39.0%. Por URL, menor scroll con 100 o más sesiones: /pt/gift 14.6% (162), /pt 16.2% (129), webpromo promo-bf-meta 25.9% (240). guia.kinedu.com: 220 sesiones, 65 errores de script.
 
 ## A/B (ninguno vivo, ninguno con 1,000 vistas por variante)
 | Prueba | Datos | Lift | p | Estado |
@@ -75,19 +77,19 @@ Fecha: 2026-11-30. Fuente: weekly-2026-11-30.json (sin errores). Entre paréntes
 | hero (layout) | 1 vista | n/d | n/d | sin datos |
 
 ## Anomalías
-- CVR del sitio 6.95% contra 14.07% (-51%): efecto de mezcla, 39.5% de las vistas son páginas de Gift; el JSON no separa conversiones por página.
+- CVR del sitio 6.97% contra 13.70% (-49%): efecto de mezcla, 39.5% de las vistas son páginas de Gift; el JSON no separa conversiones por página.
 - Gift: 259 de 272 vistas al checkout en 4 días (27 al 30-nov) con 2 pagos iniciados y 0 pagadas; PT trae 2,851 vistas a /pt/gift y 0 pagadas. 0 canjeadas, 1 enviada, 2 pendientes.
 - Google: últimos 7 días (21 al 27-nov) 1,673 clics contra 2,111 los 7 previos (-21%); posición 10.4 el 25 al 27-nov. La ventana 31-oct a 27-nov sigue +42% contra la anterior.
 - Página con caída > 20% y más de 50 clics previos: /pt/blog/atividades-sobre-animais 51 contra 65 (-22%).
-- Clarity: errores de script 3.97% (600) contra 2.79% (187); guia.kinedu.com 66, home 18, /pt/gift 17; móvil 4.44%. Scroll 50.6% contra 65.0% (cambió la mezcla: tráfico de Instagram a Gift y Black Friday).
+- Clarity: errores de script 3.95% (598) contra 4.35% (393), sin empeorar; guia.kinedu.com 65, /pt/gift 17. Scroll 50.7% contra 67.2%: cambió la mezcla (Instagram a Gift y Black Friday), no hay cambio en una página.
 - Masterclasses: checkouts 11 contra 20 (-45%), vistas de clase -19%, 0 compras; 0 de 6 compradores históricos han empezado una clase.
 - Afiliados Masterclasses: 8,218 clics y 2 ventas ($34.99) contra 404 visitantes en 14 d; el contador parece acumulado, sin ventana.
 - Páginas de Black Friday de webpromo (promo-bf-meta 2,024 sesiones en Clarity en 3 días) no aparecen en weekly_pull: solo vienen 3 placements.
 
 ## Datos que faltan
-- No existen weekly-2026-11-16 ni 11-23 en history/; el JSON anterior es el del 9-nov. Para semana contra semana uso prevWeek del JSON de hoy y el reporte del Medidor del 23-nov.
-- Clarity: solo 3 días por llamada y un archivo en los últimos 7 días (clarity-2026-11-30); no hay acumulado de 7 días. Comparado contra el pull del 9-nov (otro mix de tráfico).
-- prevWeek del sitio en el JSON de hoy (10,122 vistas, 2,288 únicos) difiere del que citó el Medidor (9,373 y 2,183): la ventana se movió.
-- Webpromo no declara su ventana en el JSON; el Medidor la lee como 7 d. No vienen utm_source=blog ni la tabla Campañas (utm) de /analytics (email, ig).
-- Gift: created y storefront de Masterclasses sin dato de la semana previa. Bing AI Performance sin API. Contact us: no hay evento fallback en el top de CTAs.
-- Clarity no entrega profundidad de scroll confiable en páginas cortas de webpromo (marca 100%).
+- Los weekly del 17 y 23-nov sí existen en history/; la versión anterior de este reporte comparó contra el del 9-nov y quedó corregida aquí.
+- Clarity: 3 días por llamada, con ventanas que se traslapan; no se suman. Webpromo no declara su ventana (se lee como 7 d).
+- No vienen utm_source=blog ni la tabla Campañas (utm) de /analytics (email, ig). Sin conversiones por página.
+- Páginas de Black Friday de webpromo (promo-bf-meta, promo-minimal-bf) no están en el recolector.
+- Bing AI Performance sin API. Contact us: no hay evento fallback en el top de CTAs.
+- prevWeek del sitio en el JSON de hoy (10,122 vistas, 2,288 únicos) difiere del thisWeek del 23-nov (9,373, 2,183): la ventana se movió. Uso el del 23-nov.
