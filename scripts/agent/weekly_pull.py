@@ -173,7 +173,35 @@ def site_stats():
     def agg(days):
         pv = sum(x.get("pageViews", 0) for x in days); uv = sum(x.get("uniqueVisitors", 0) for x in days); cv = sum(x.get("conversions", 0) for x in days)
         return {"pageViews": pv, "uniqueVisitors": uv, "conversions": cv, "cvr": (cv / uv * 100) if uv else 0}
+    # Gift aparte (30-nov-2026, "dale 3"): 39.5% de las vistas eran Gift y hundian el CVR del sitio.
+    # Conversiones/vistas por grupo desde convByPage y pages del daily; utm = tabla "fuente|campaña|página".
+    is_gift = lambda p: p.split("?")[0].rstrip("/").endswith("/gift") or p.split("?")[0].endswith("/gift.html")
+    def split(days):
+        g = {"views": 0, "conversions": 0}; r = {"views": 0, "conversions": 0}; gift_by_lang = {}
+        for x in days:
+            for p, n in (x.get("pages") or {}).items():
+                t = g if is_gift(p) else r; t["views"] += n
+                if is_gift(p):
+                    gl = gift_by_lang.setdefault(p, {"views": 0, "conversions": 0}); gl["views"] += n
+            for p, n in (x.get("convByPage") or {}).items():
+                t = g if is_gift(p) else r; t["conversions"] += n
+                if is_gift(p):
+                    gift_by_lang.setdefault(p, {"views": 0, "conversions": 0})["conversions"] += n
+        for t in (g, r, *gift_by_lang.values()):
+            t["cvrPerView"] = round(t["conversions"] / t["views"] * 100, 2) if t["views"] else 0
+        return {"gift": g, "restOfSite": r, "giftByPage": gift_by_lang}
+    def utm_table(days):
+        acc = {}
+        for x in days:
+            for k, n in (x.get("utm") or {}).items(): acc[k] = acc.get(k, 0) + n
+        rows = []
+        for k, n in sorted(acc.items(), key=lambda kv: -kv[1])[:40]:
+            src, camp, page = (k.split("|") + ["", "", ""])[:3]
+            rows.append({"source": src, "campaign": camp, "page": page, "views": n})
+        return rows
     out["site"] = {
+        "giftSplit": {"thisWeek": split(daily[-7:]), "prevWeek": split(daily[:-7][-7:])},
+        "utmThisWeek": utm_table(daily[-7:]),
         "thisWeek": agg(daily[-7:]), "prevWeek": agg(daily[:-7][-7:]),
         "topPages": d.get("topPages", [])[:25], "topCTAs": d.get("topCTAs", [])[:25], "topReferrers": d.get("topReferrers", [])[:15],
         "abSummary": d.get("abSummary", {}), "source": (d.get("meta") or {}).get("source"),

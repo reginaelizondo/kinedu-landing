@@ -520,6 +520,25 @@ footer a{color:var(--body)}
 
 <script>
 // Checkout language follows the page path: /gift → en, /es/gift → es, /pt/gift → pt
+// A/B del hero de Gift (30-nov-2026, "dale 1"): 50/50 sticky en localStorage, ?gift=a|b fuerza la variante.
+// B: el botón del hero y de la barra móvil va directo al checkout con el texto "Gift a full year". A es la página de siempre.
+var giftVar = (function(){
+  try {
+    var f = new URLSearchParams(location.search).get('gift');
+    if (f === 'a' || f === 'b') { localStorage.setItem('kinedu-gift-ab', f); return f; }
+    var v = localStorage.getItem('kinedu-gift-ab');
+    if (v !== 'a' && v !== 'b') { v = Math.random() < 0.5 ? 'a' : 'b'; localStorage.setItem('kinedu-gift-ab', v); }
+    return v;
+  } catch (e) { return 'a'; }
+})();
+if (giftVar === 'b') {
+  document.querySelectorAll('.hero a.btn.orange, .mcta a.btn').forEach(function(a){
+    a.setAttribute('data-checkout', ''); a.removeAttribute('href');
+    var svg = a.querySelector('svg'); a.textContent = 'Gift a full year'; if (svg) { a.appendChild(document.createTextNode(' ')); a.appendChild(svg); }
+  });
+}
+try { window.clarity && clarity('set', 'giftab', giftVar); } catch (e) {}
+
 (function(){
   var m = /^\/(es|pt)(\/|$)/.exec(location.pathname);
   var lang = m ? m[1] : 'en';
@@ -573,6 +592,7 @@ document.querySelectorAll('.faq-q').forEach(function(q){
   var page = location.pathname.replace(/\.html$/, '');
   function send(extra){ try { navigator.sendBeacon('/api/track', JSON.stringify(Object.assign({ page: page, referrer: document.referrer, lang: lang }, extra || {}))); } catch (e) {} }
   send();
+  try { if (typeof giftVar !== 'undefined') send({ event: 'ab_view', variant: 'gift-' + giftVar }); } catch (e) {}
   function label(a){
     if (a.hasAttribute('data-checkout')) return 'Gift — Checkout (1 year)';
     if (/masterclasses\/gift/.test(a.getAttribute('href') || '')) return 'Gift — Masterclass gift';
@@ -582,7 +602,9 @@ document.querySelectorAll('.faq-q').forEach(function(q){
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a'); if (!a) return;
     var l = label(a); if (!l) return;
-    send({ event: 'conversion', cta: l });
+    var ex = { event: 'conversion', cta: l };
+    if (a.hasAttribute('data-checkout') && typeof giftVar !== 'undefined') ex.variant = 'gift-' + giftVar;
+    send(ex);
     // Etiqueta en Clarity para filtrar las grabaciones del clic al checkout (giftcta = checkout)
     if (a.hasAttribute('data-checkout')) { try { window.clarity && clarity('set', 'giftcta', 'checkout'); } catch (err) {} }
   }, true);
