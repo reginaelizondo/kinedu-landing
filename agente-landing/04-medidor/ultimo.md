@@ -1,31 +1,31 @@
-# Medición · lunes 23 de noviembre de 2026
+# Medición · lunes 30 de noviembre de 2026
 
-Fuente: `weekly-2026-11-23.json` (generado hoy, sin errores) contra `weekly-2026-11-17.json`. abSummary y Masterclasses/Gift son ventanas de 14 días; el sitio es 7 d contra 7 d previos; Google 28 d (24-oct al 20-nov).
+Fuente: `weekly-2026-11-30.json` (hoy, sin errores). Límite: en history/ no están los JSON del 17 y 23-nov; "antes" sale de mi reporte del 23-nov (mismas ventanas: sitio 7 d, Masterclasses y Gift 14 d, Google 28 d).
 
-## A/B (CVR = clics al CTA entre vistas, 14 d)
-- **herobtn (azul A, naranja B): CERRADO el 18-nov** (naranja fijo). Final: A 10.5% (102/968), B 9.2% (87/947), lift -13%, p 0.32. Con el corte del 16-nov: 13.8% vs 13.3%, p 0.74. Sin ganadora, nunca hubo diferencia. B no pasa el umbral de apagar (-13% pero p 0.32).
-- **herocopy ("today" A, "every single day" B): CERRADO el 18-nov** ("today" fijo). Final: A 9.0% (88/973), B 10.8% (101/938), +19%, p 0.21. Sin ganadora. EN B 12.0% vs 9.1%, ES y PT iguales: ruido.
-- Los dos arrastran vistas del 9 al 17-nov dentro de la ventana de 14 d; no sigue habiendo reparto. Instrucción al Implementador: ninguna. Revisar en 7 días que el reparto ya no mande beacons.
-- **Menú móvil (único A/B vivo):** A 22.0% (27/123), B 32.3% (43/133), **+47%**, z 1.86, **p 0.06**. EN 20.2% vs 33.0% (89 y 97 vistas), ES 26.3% vs 23.5%, PT 26.7% vs 36.8%. Sin 95%. **Faltan ~880 vistas en A** (y ~870 en B) para 1,000; al ritmo de 123 por 14 d tarda más de 3 meses. B no va abajo: no se apaga. Instrucción: ninguna; decidir si se fija B por gusto, porque la muestra no llegará pronto.
-- **hero (layout) y blog:** cerrados (hero 1 vista, blog 0).
-- **Webpromo landing-kinedu (7 d):** llegaron 560 (532, +5%), correos 119 (114), iniciaron 25 (26), pagadas 5 (6), ingreso $389.24 ($485.52, **-20%**). El JSON no trae utm_source=blog ni parte por variante. Un clic no es una venta: el clic del hero no cambió con color ni copy y las ventas siguen en 5 a 6 por semana.
+## A/B
+- **No hay ningún A/B vivo.** herobtn y herocopy cerrados el 18-nov, menú móvil B fijo desde el 24-nov. Instrucción al Implementador: ninguna.
+- Cierre del menú (ventana 14 d, mezcla de antes y después del 24-nov): A 28.6% (16/56), B 31.2% (58/186), +9%, p 0.71. EN 27.3% vs 28.6%, ES 33% vs 34%, PT 33% vs 43% (muestras de 6 a 133). El +47% (p 0.06) de la semana pasada se encogió a +9%: B no fue ganadora clara, solo no perdió. Nunca llegó a 1,000 vistas.
+- Residuos: herobtn muestra A 15.7% (28/178) vs B 6.6% (11/167), p 0.007, pero es ruido de visitantes con la variante guardada en localStorage tras el cierre (todos ven naranja). No es un resultado, no actuar. herocopy 10.7% vs 11.9%, p 0.72. blog: 0 beacons. hero layout: 1 vista.
+- El reparto ya casi no manda beacons, aún quedan ~350 vistas con variante en 14 d. Sin acción.
+- Webpromo landing-kinedu 7 d: llegaron 516 (560, -8%), correos 106 (119, -11%), iniciaron 22 (25), pagadas 4 (5), ingreso $272.18 ($389.24, **-30%**). Mix: 3 de p79-t7 ($225.90) y 1 de p49 ($46.28). El JSON no trae utm_source=blog. Un clic no es una venta: 8 de cada 10 que llegan no dejan correo y 4 pagan.
 
 ## Recomendaciones de la semana pasada
-- Estratega 17-nov 1 (Masterclasses: confirmar acceso en el pago y botón "Empezar mi clase"): **no se hizo**. Paola dijo "espera" el 20-nov (lo hacen ellas en la app). Dato: checkouts 20 (13), compras 1 (1), de 6 compradores 0 han empezado una clase. Sigue abierto.
-- Estratega 17-nov 2 (fuente en la calculadora ES): **se hizo** el 18-nov (ACOG, b9a378ac). Calculadora ES publicada el 17-nov; su efecto en Google se mide desde el 15-dic (28 d).
-- Estratega 17-nov 3 (cerrar hero y definición "Kinedu es..."): **se hizo** el 18-nov (hero fijo naranja + today, definición EN/ES/PT). Efecto: CVR del sitio 13.7% (13.8%), plano, como se esperaba.
-- Investigador 19-nov: título ES cuidados del recién nacido, metas y sección "hambre en el vientre" EN/PT **hechos** el 21-nov (directo). Nodriza ES y cobertor PT quedaron como PREVIEW noindex: **falta "va" de Paola**. Sin datos de Google aún (muy reciente).
-- Pendientes sin respuesta: `?lang=es|pt` (6 semanas) y reescritura PT "atividades criancas 1 ano" (3 semanas).
+- Estratega 23-nov 1 (menú móvil B fijo): **se hizo** el 24-nov (dale 1 de Paola). Clics por apertura 31.2%, en línea con lo previsto (~32%).
+- Estratega 23-nov 2 (publicar nodriza ES y cobertor PT): **se hizo** el 24-nov. Sin lectura aún: la ventana de Google termina el 27-nov. Lectura el 21-dic.
+- Estratega 23-nov 3 (title y meta PT 1 año y animales): **se hizo** el 24-nov. animales 51 clics (65 en el corte previo) pos 6.5 (7.1): aún sin efecto, ventana casi toda anterior al cambio. Lectura 21-dic.
+- Investigador 26-nov (dolor de pechos ES, brinquedos PET PT, lanugo PT): **no se hizo**, sin respuesta en este corrido. Sigue en el hilo.
+- Extra: filtro de autorreferidos en track.js (25-nov) **hecho**. Home sin picos: el JSON ya no trae vistas del home de miles por día de bucle.
+- Pendientes sin respuesta: `?lang=es|pt` (8 semanas), reescritura PT 1 año (suplida por la rec de metas), Masterclasses checkout ("espera" de Paola).
 
 ## Semana vs semana (marcado si pasa de 15%)
-- **Sitio 7 d:** visitas 9,373 (15,886, **-41%**; la semana previa traía el pico de www.aocr.org), únicos 2,183 (2,349, -7%), conversiones 299 (323, -7%), CVR 13.7% (13.8%). Referido www.aocr.org ahora 252 (antes 1,068): el tráfico raro bajó.
-- **Google 28 d:** clics 6,999 (5,287, **+32%**), impresiones 1,196,385 (949,587, **+26%**), CTR 0.59%, posición 9.3 (9.5). Contra el corte de la semana pasada (6,610) sube 6%. Recuperación real. Bing 564 clics (496, **+14%**, casi).
-- **Masterclasses 14 d:** visitors 428 (484, -12%), classViews 297 (211, **+41%**), checkoutsStarted 20 (13, **+54%**), purchases 1 (1), revenue $34.99 (igual). Fuentes: directo 336, email 116, push 58. Cuello: 20 checkouts, 1 compra (5%).
-- **Gift 14 d:** checkout_viewed 13 (14), started 3 (5, **-40%**, base chica), paid 2 (2), ingreso $119.98. Los correos de Gift con utm_source=email se miden en la tabla Campañas (utm) de /analytics; el JSON no las trae.
-- **Assessment:** started 132 (130), completed 111 (110), cuentas 189 (179, +6%), purchases 55 (55). Webpromo assessment-landing: llegaron 37 (52, **-29%**), correos 1, pagadas 0.
+- **Sitio 7 d:** visitas 11,815 (9,373, **+26%**), únicos 5,881 (2,183, **+169%**), conversiones 409 (299, **+37%**), CVR **7.0%** (13.7%, **-49%**). Causa: tráfico de Gift. /pt/gift 2,851 vistas, /es/gift 1,492, /gift 325; Instagram 3,019 referidos (antes casi nada), m.facebook 820. Lectura: el CVR del hero no se rompió, se diluyó con visitas de una campaña que no usan el CTA del hero.
+- **Google 28 d (24-oct al 27-nov):** clics 6,981 (6,999, plano), impresiones 1,204,217 (1,196,385, +1%), CTR 0.58%, posición 9.4 (9.3). La alza de +32% se estabilizó. Bing 573 clics (564, +2%).
+- **Masterclasses 14 d:** visitors 404 (428, -6%), classViews 241 (297, **-19%**), checkoutsStarted 11 (20, **-45%**), purchases 0 (1), revenue $0 ($34.99). Fuentes: directo 358, email 97, push 34. Compradores históricos sin empezar clase: sigue en 0 (engagement: started 0 de 6 compradores).
+- **Gift 14 d:** checkout_viewed 271 (13, ×21 desde el 27-nov: 94, 77, 47 y 40 por día), started 5 (3), created 5, **paid 3 (2, +50%)**, ingreso $169.97 ($119.98, +42%). Pagadas por idioma: ES 2 ($119.98), EN 1 ($49.99), PT 0. Conversión de la campaña: 3 de 271 vistas al checkout (1.1%). PT trae casi todas las visitas a /gift y 0 pagadas. Las visitas con utm_source=email o ig no vienen en el JSON (tabla Campañas (utm) de /analytics).
+- **Assessment:** started 142 (132, +8%), completed 120 (111, +8%), compras 55 (55, plano), cuentas 204 (189). Webpromo assessment-landing: llegaron 32 (37, -14%), correos 2, pagadas 0.
 
 ## Para el Analista y el Estratega
-- El hero ya no es palanca: 4,000 vistas entre dos pruebas, cero efecto. Lo que falta está después del clic (560 llegan, 119 correos, 5 pagan).
-- Masterclasses: la demanda sube (+41% clases vistas, +54% checkouts) y la compra no. Ya está en manos de Paola/app.
-- Google se recupera: hacer seguimiento de las URLs publicadas el 17-nov y 21-nov antes de tocar más plantilla.
-- Menú móvil: decidir fijar B sin 95% o dejarlo corriendo meses.
+- Gift es la noticia: tráfico ×20 hacia /gift por Instagram y Facebook, 3 pagadas. Medir por idioma y por utm (la tabla Campañas) y revisar por qué PT no paga. Para el CVR del sitio, separar /gift del resto.
+- El hero y el menú ya no se mueven. Lo que queda es después del clic: 516 llegan a webpromo, 106 dan correo, 4 pagan.
+- Masterclasses se enfrió (-19% clases vistas, -45% checkouts, 0 compras) tras subir la semana pasada.
+- Google estable en 6,981 clics. Lecturas de lo publicado el 17, 21 y 24-nov: 15-dic y 21-dic.
