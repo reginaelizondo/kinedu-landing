@@ -2,8 +2,17 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-11-30 09:31.
+Última actualización: 2026-11-30 10:47.
 
+
+## Semana del 2026-11-30
+
+- 🔧 **2026-11-30-01** · Gift · Gift: A/B del botón del hero directo al checkout  _(Implementador)_
+  - _estado: publicado · commit bafa17b · medir: 2026-12-07 · ⏳ por medir_
+  - B manda hero y barra móvil al checkout con copy 'Gift a full year'; ?gift=a|b; abSummary.gift. Esperado: más clics a Checkout (1 year) por vista que el 0.6% actual.
+- 🔧 **2026-11-30-02** · Infra · weekly_pull: CVR de Gift aparte y tabla utm  _(Implementador)_
+  - _estado: publicado · commit bafa17b · medir: 2026-12-07 · ⏳ por medir_
+  - giftSplit y utmThisWeek en el JSON semanal; el reporte del 7-dic debe traer CVR sin Gift.
 
 ## Semana del 2026-11-23
 
