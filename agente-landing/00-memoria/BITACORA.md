@@ -2,7 +2,7 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-11-30 10:47.
+Última actualización: 2026-12-01 10:38.
 
 
 ## Semana del 2026-11-30
@@ -13,6 +13,9 @@ Registro único de lo que hace el agente de la landing. Generado desde `bitacora
 - 🔧 **2026-11-30-02** · Infra · weekly_pull: CVR de Gift aparte y tabla utm  _(Implementador)_
   - _estado: publicado · commit bafa17b · medir: 2026-12-07 · ⏳ por medir_
   - giftSplit y utmThisWeek en el JSON semanal; el reporte del 7-dic debe traer CVR sin Gift.
+- 🔧 **2026-12-01-01** · Contenido · Previews ES pechos, PT garrafa PET revisado y PT lanugo (consolidar)  _(Implementador)_
+  - _estado: preview · commit pendiente · medir: 2027-01-05 · ⏳ por medir_
+  - Tres previews noindex esperando va. Pechos ES: respuesta corta, tabla por trimestre, FAQ. Lanugo PT: la gemela tiene 429 impr y 0 clics, 301 escrito sin aplicar. Efecto esperado +190 a 270 clics/mes entre las tres.
 
 ## Semana del 2026-11-23
 
