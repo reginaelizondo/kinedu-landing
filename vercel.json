@@ -293,6 +293,11 @@
   ],
   "redirects": [
     {
+      "source": "/pt/blog/e-normal-ter-lanugo-em-recem-nascidos",
+      "destination": "/pt/blog/lanugo",
+      "permanent": true
+    },
+    {
       "source": "/pt/book/introduction",
       "destination": "/pt/book",
       "permanent": false
