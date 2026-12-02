@@ -2,7 +2,7 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-01 12:09.
+Última actualización: 2026-12-02 10:15.
 
 
 ## Semana del 2026-11-30
@@ -19,6 +19,9 @@ Registro único de lo que hace el agente de la landing. Generado desde `bitacora
 - 🔧 **2026-12-01-02** · Contenido · Publicados pechos ES, garrafa PET PT y lanugo PT (301 gemela)  _(Implementador)_
   - _estado: publicado · commit e8af35a · medir: 2026-12-29 · ⏳ por medir_
   - Va de Paola en Contenido 26-nov. Reescrituras en su URL y consolidación con 301 de e-normal-ter-lanugo. Se espera subir CTR (pechos 0.19%, garrafa 0.55%, lanugo 0.11%).
+- 🔧 **2026-12-02-01** · Gift · Gift PT: preview con precio en reales  _(Implementador)_
+  - _estado: preview · commit 3b0b93c · medir: 2026-12-16 · ⏳ por medir_
+  - Paola confirmó reales 249.90; preview noindex de pt/gift con R$ 249,90 y R$ 20,83 por mês, espera va. Esperado: más clics al checkout de PT al ver la moneda local (0 pagadas con 2,851 vistas).
 
 ## Semana del 2026-11-23
 
