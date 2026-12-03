@@ -2,7 +2,7 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-02 10:15.
+Última actualización: 2026-12-03 16:53.
 
 
 ## Semana del 2026-11-30
@@ -22,6 +22,9 @@ Registro único de lo que hace el agente de la landing. Generado desde `bitacora
 - 🔧 **2026-12-02-01** · Gift · Gift PT: preview con precio en reales  _(Implementador)_
   - _estado: preview · commit 3b0b93c · medir: 2026-12-16 · ⏳ por medir_
   - Paola confirmó reales 249.90; preview noindex de pt/gift con R$ 249,90 y R$ 20,83 por mês, espera va. Esperado: más clics al checkout de PT al ver la moneda local (0 pagadas con 2,851 vistas).
+- 🔧 **2026-12-03-01** · Contenido · Previews 3-dic: ES recien nacido, EN pregnancy calculator, ES instrumentos reciclados  _(Implementador)_
+  - _estado: preview · commit pendiente · medir: 2027-01-04 · ⏳ por medir_
+  - Tres reescrituras en preview noindex tras dale todo de Paola; al va reemplazan la URL viva. Medir clics y CTR por URL en Search Console 28 d antes y despues.
 
 ## Semana del 2026-11-23
 
