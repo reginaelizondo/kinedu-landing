@@ -56,7 +56,7 @@ window.TRANSLATIONS = Object.assign(window.TRANSLATIONS || {}, {
 
     // BLOG TEASER
     'blog.headline': 'Orientação real para pais reais',
-    'blog.sub': 'Artigos respaldados por especialistas sobre sono, desenvolvimento, alimentação e muito mais, escritos como um amigo que é pediatra.',
+    'blog.sub': 'Artigos respaldados por especialistas sobre sono, desenvolvimento, alimentação e muito mais, escritos como um amigo que entende de desenvolvimento infantil.',
     'blog.seeAll': 'Ver todos os artigos →',
 
     // HERO
@@ -121,7 +121,7 @@ window.TRANSLATIONS = Object.assign(window.TRANSLATIONS || {}, {
 
     'f2.tag': 'Orientação Especializada',
     'f2.title': 'Respostas reais, de especialistas reais.',
-    'f2.body': 'Sono, alimentação, desenvolvimento, comportamento: os especialistas do Kinedu cobrem tudo com aulas ao vivo e conteúdo gravado. Sem precisar esperar a próxima consulta com o pediatra.',
+    'f2.body': 'Sono, alimentação, desenvolvimento, comportamento: os especialistas do Kinedu cobrem tudo com aulas ao vivo e conteúdo gravado. Sem precisar esperar para ter uma resposta de verdade.',
 
     'f3.tag': 'Acompanhamento de Marcos',
     'f3.title': 'Pare de se perguntar se está tudo bem. Descubra.',
@@ -133,7 +133,7 @@ window.TRANSLATIONS = Object.assign(window.TRANSLATIONS || {}, {
 
     'f5.tag': 'Registro do Bebê',
     'f5.title': 'Um só lugar para registrar tudo.',
-    'f5.body': 'Registre mamadas, sono e fraldas na hora. Identifique padrões, compartilhe com o pediatra e sinta que tem o dia sob controle.',
+    'f5.body': 'Registre mamadas, sono e fraldas na hora. Identifique padrões e sinta que tem o dia sob controle.',
 
     // LOGOS
     'logos.title': 'Visto em',
@@ -164,7 +164,7 @@ window.TRANSLATIONS = Object.assign(window.TRANSLATIONS || {}, {
     'faq.q3': 'E se eu tiver dúvidas ou precisar de ajuda?',
     'faq.a3': 'Escreva para <a href="mailto:hello@kinedu.com" style="color: var(--kinedu-blue); text-decoration: underline;">hello@kinedu.com</a>. Uma pessoa real vai te responder, sem formulário de contato para procurar.',
     'faq.q4': 'Alguma parte é realmente grátis?',
-    'faq.a4': 'Sim. Você tem 7 dias grátis com acesso a tudo. Depois são $7/mês, ou menos no plano anual. Cancele quando quiser. Muitos pais dizem que é mais barato que uma consulta com o pediatra e usam todos os dias.',
+    'faq.a4': 'Sim. Você tem 7 dias grátis com acesso a tudo. Depois são $7/mês, ou menos no plano anual. Cancele quando quiser. Muitos pais dizem que usam todos os dias.',
     'faq.q5': 'Para que idades é o Kinedu?',
     'faq.a5': 'O Kinedu cobre da gravidez até os 6 anos. Cada atividade, marco e orientação é adaptada à idade e à fase exata do seu bebê. O app cresce junto com o seu filho.',
     'faq.q6': 'Preciso de brinquedos especiais?',

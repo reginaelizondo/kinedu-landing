@@ -56,7 +56,7 @@ window.TRANSLATIONS = Object.assign(window.TRANSLATIONS || {}, {
 
     // BLOG TEASER
     'blog.headline': 'Real guidance for real parents',
-    'blog.sub': 'Expert-backed articles on sleep, development, feeding, and more. Written like a friend who happens to be a pediatrician.',
+    'blog.sub': 'Expert-backed articles on sleep, development, feeding, and more. Written like a friend who knows child development.',
     'blog.seeAll': 'See all articles →',
 
     // HERO
@@ -123,7 +123,7 @@ window.TRANSLATIONS = Object.assign(window.TRANSLATIONS || {}, {
 
     'f2.tag': 'Expert Guidance',
     'f2.title': 'Real answers, from real experts.',
-    'f2.body': 'Kinedu\'s experts cover sleep, feeding, development, and behavior through live classes and on-demand content. No more waiting for the next pediatrician appointment to get a real answer.',
+    'f2.body': 'Kinedu\'s experts cover sleep, feeding, development, and behavior through live classes and on-demand content. No more waiting to get a real answer.',
 
     'f3.tag': 'Milestone Tracking',
     'f3.title': 'Stop wondering if they\'re on track. Know.',
@@ -135,7 +135,7 @@ window.TRANSLATIONS = Object.assign(window.TRANSLATIONS || {}, {
 
     'f5.tag': 'Baby Tracker',
     'f5.title': 'One place to track everything.',
-    'f5.body': 'Log feeds, sleep, and diapers as you go. Spot patterns, share with your pediatrician, and actually feel on top of the day.',
+    'f5.body': 'Log feeds, sleep, and diapers as you go. Spot patterns and actually feel on top of the day.',
 
     // LOGOS
     'logos.title': 'As seen in',
@@ -160,13 +160,13 @@ window.TRANSLATIONS = Object.assign(window.TRANSLATIONS || {}, {
     // FAQ
     'faq.title': 'Questions you probably have',
     'faq.q1': 'What is Kinedu, exactly?',
-    'faq.a1': 'It\'s a baby development app built by child development experts and grounded in early childhood science. It gives you a personalized daily plan of activities, tracks your baby\'s milestones, and connects you with real experts through live classes and courses. Think of it as having a pediatric development specialist in your pocket.',
+    'faq.a1': 'It\'s a baby development app built by child development experts and grounded in early childhood science. It gives you a personalized daily plan of activities, tracks your baby\'s milestones, and connects you with real experts through live classes and courses. Think of it as having a child development specialist in your pocket.',
     'faq.q2': 'How do I actually get the app?',
     'faq.a2': 'Sign up here, then check your email. You\'ll get a temporary password and download links for iPhone and Android. It takes about 2 minutes to be up and running.',
     'faq.q3': 'What if I have questions or need help?',
     'faq.a3': 'Just email us at <a href="mailto:hello@kinedu.com" style="color: var(--kinedu-blue); text-decoration: underline;">hello@kinedu.com</a>. A real person will get back to you. No digging through a help center to find a contact form.',
     'faq.q4': 'Is any part of it actually free?',
-    'faq.a4': 'Yes. You get a full 7-day free trial with access to everything. After that, it\'s $7/month, or less if you go yearly. Cancel anytime. A lot of parents tell us it\'s cheaper than one pediatrician visit and they use it every single day.',
+    'faq.a4': 'Yes. You get a full 7-day free trial with access to everything. After that, it\'s $7/month, or less if you go yearly. Cancel anytime. A lot of parents tell us they use it every single day.',
     'faq.q5': 'What age is Kinedu for?',
     'faq.a5': 'Kinedu covers pregnancy through age 6. Every activity, milestone, and piece of guidance is tailored to your baby\'s exact age and developmental stage, so the app grows with your child.',
     'faq.q6': 'Do I need special toys?',
