@@ -2,7 +2,7 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-03 16:53.
+Última actualización: 2026-12-03 17:18.
 
 
 ## Semana del 2026-11-30
@@ -25,6 +25,9 @@ Registro único de lo que hace el agente de la landing. Generado desde `bitacora
 - 🔧 **2026-12-03-01** · Contenido · Previews 3-dic: ES recien nacido, EN pregnancy calculator, ES instrumentos reciclados  _(Implementador)_
   - _estado: preview · commit pendiente · medir: 2027-01-04 · ⏳ por medir_
   - Tres reescrituras en preview noindex tras dale todo de Paola; al va reemplazan la URL viva. Medir clics y CTR por URL en Search Console 28 d antes y despues.
+- 🔧 **2026-12-03-02** · Contenido · Publicadas 3 reescrituras: ES recién nacido, EN pregnancy calculator, ES instrumentos reciclados  _(Implementador)_
+  - _estado: publicado · commit pendiente · medir: 2027-01-04 · ⏳ por medir_
+  - Reemplazan las URLs vivas con el contenido aprobado (respuesta rápida, tablas, FAQ). Esperado: más CTR en Search Console a 28 días.
 
 ## Semana del 2026-11-23
 
