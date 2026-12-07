@@ -2,17 +2,19 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-03 17:18.
+Última actualización: 2026-12-07 16:25.
 
 
 ## Semana del 2026-11-30
 
 - 🔧 **2026-11-30-01** · Gift · Gift: A/B del botón del hero directo al checkout  _(Implementador)_
-  - _estado: publicado · commit bafa17b · medir: 2026-12-07 · ⏳ por medir_
+  - _estado: publicado · commit bafa17b · medir: 2026-12-07 · ➖ neutral_
   - B manda hero y barra móvil al checkout con copy 'Gift a full year'; ?gift=a|b; abSummary.gift. Esperado: más clics a Checkout (1 year) por vista que el 0.6% actual.
+  - **Resultado:** 7-dic: 140 vistas con variante en la semana (campaña de Gift cayó de 4,641 a 190 vistas). A 7.4% (6/81) vs B 10.2% (6/59), +37%, p 0.56, sin ganadora. Faltan ~1,900 vistas por variante; se cierra sin ganadora si la campaña sigue apagada.
 - 🔧 **2026-11-30-02** · Infra · weekly_pull: CVR de Gift aparte y tabla utm  _(Implementador)_
-  - _estado: publicado · commit bafa17b · medir: 2026-12-07 · ⏳ por medir_
+  - _estado: publicado · commit bafa17b · medir: 2026-12-07 · ✅ win_
   - giftSplit y utmThisWeek en el JSON semanal; el reporte del 7-dic debe traer CVR sin Gift.
+  - **Resultado:** 7-dic: el JSON ya trae giftSplit y utmThisWeek. CVR por vista: Gift 14.2% (190 vistas) vs resto del sitio 3.55% (3.57% antes). Falta utm_source=blog.
 - 🔧 **2026-12-01-01** · Contenido · Previews ES pechos, PT garrafa PET revisado y PT lanugo (consolidar)  _(Implementador)_
   - _estado: preview · commit pendiente · medir: 2027-01-05 · ⏳ por medir_
   - Tres previews noindex esperando va. Pechos ES: respuesta corta, tabla por trimestre, FAQ. Lanugo PT: la gemela tiene 429 impr y 0 clics, 301 escrito sin aplicar. Efecto esperado +190 a 270 clics/mes entre las tres.
@@ -41,8 +43,9 @@ Registro único de lo que hace el agente de la landing. Generado desde `bitacora
   - _estado: publicado · commit pendiente · medir: 2026-12-21 · ⏳ por medir_
   - Solo metas, sin tocar el cuerpo. Esperado: CTR por URL arriba con posicion igual (hoy ~1.7% y ~1.0%).
 - 🔧 **2026-11-25-01** · Infra · track.js descarta vistas cuyo referrer es la misma página  _(Implementador)_
-  - _estado: publicado · commit 48f6f01 · medir: 2026-12-02 · ⏳ por medir_
+  - _estado: publicado · commit 48f6f01 · medir: 2026-12-02 · ✅ win_
   - Los picos del home (10, 14, 16, 20-nov) eran una máquina recargando el home con referrer www.kinedu.com y únicos planos. Regla sin memoria: pageview con referrer kinedu.com y mismo path se descarta. Esperado: sin picos de vistas con únicos planos; costo: se pierde la recarga legítima del mismo URL.
+  - **Resultado:** 7-dic: sin picos del home; resto del sitio 7,886 vistas en 7 d (7,730 la semana anterior), plano.
 
 ## Semana del 2026-11-16
 
