@@ -2,7 +2,7 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-08 09:15.
+Última actualización: 2026-12-08 13:22.
 
 
 ## Semana del 2026-12-07
@@ -13,6 +13,9 @@ Registro único de lo que hace el agente de la landing. Generado desde `bitacora
 - 🔧 **2026-12-08-02** · A/B · A/B homegift: franja de Gift en el home  _(Implementador)_
   - _estado: publicado · commit bd3b6b6 · medir: 2026-12-22 · ⏳ por medir_
   - B muestra franja entre precios y FAQ hacia /gift con utm home-band; Gift con intención convierte 14.2% por vista vs 3.55%. Guardrail: Hero Try Free y badges no bajan.
+- 🔧 **2026-12-08-03** · Contenido · Preview EN Best baby development apps (2026)  _(Implementador)_
+  - _estado: preview · commit pending · medir: 2027-01-05 · ⏳ por medir_
+  - Pagina nueva noindex sin enlazar; tabla por tipo de ayuda sin nombrar competidores (decision de Paola 8-dic). Al va se publica; se mide impresiones GSC y referidos de IA.
 
 ## Semana del 2026-11-30
 
