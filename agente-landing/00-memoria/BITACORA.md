@@ -2,7 +2,7 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-08 13:22.
+Última actualización: 2026-12-08 13:33.
 
 
 ## Semana del 2026-12-07
@@ -16,6 +16,9 @@ Registro único de lo que hace el agente de la landing. Generado desde `bitacora
 - 🔧 **2026-12-08-03** · Contenido · Preview EN Best baby development apps (2026)  _(Implementador)_
   - _estado: preview · commit pending · medir: 2027-01-05 · ⏳ por medir_
   - Pagina nueva noindex sin enlazar; tabla por tipo de ayuda sin nombrar competidores (decision de Paola 8-dic). Al va se publica; se mide impresiones GSC y referidos de IA.
+- 🔧 **2026-12-08-04** · Contenido · Preview v2 Best baby development apps: enfoque Kinedu todo en uno  _(Implementador)_
+  - _estado: preview · commit pendiente · medir: 2027-01-11 · ⏳ por medir_
+  - Paola pidió quitar el enfoque depende y mostrar lo que Kinedu ayuda a hacer, sin competencia. Preview noindex, espera va.
 
 ## Semana del 2026-11-30
 
