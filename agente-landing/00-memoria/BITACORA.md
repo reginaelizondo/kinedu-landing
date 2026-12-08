@@ -2,8 +2,17 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-07 16:27.
+Última actualización: 2026-12-08 09:15.
 
+
+## Semana del 2026-12-07
+
+- 🔧 **2026-12-08-01** · SEO · PT alimentação saudável: title, meta, resposta rápida y FAQ  _(Implementador)_
+  - _estado: publicado · commit bd3b6b6 · medir: 2027-01-11 · ⏳ por medir_
+  - Clics 83 a 42 con posición estable; meta genérica y sin FAQ. Directo, aprobó Paola. Esperado: recuperar CTR de la URL.
+- 🔧 **2026-12-08-02** · A/B · A/B homegift: franja de Gift en el home  _(Implementador)_
+  - _estado: publicado · commit bd3b6b6 · medir: 2026-12-22 · ⏳ por medir_
+  - B muestra franja entre precios y FAQ hacia /gift con utm home-band; Gift con intención convierte 14.2% por vista vs 3.55%. Guardrail: Hero Try Free y badges no bajan.
 
 ## Semana del 2026-11-30
 
