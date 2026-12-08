@@ -582,6 +582,28 @@ try{
         </div>
     </section>
 
+<style>
+.homegift{padding:8px 0 40px;background:transparent}
+.homegift[hidden]{display:none}
+.homegift-inner{max-width:880px;margin:0 auto;padding:22px 28px;background:#F5F4F0;border:1px solid #E7E2D8;border-radius:20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.homegift-text{min-width:0}
+.homegift-title{font-family:'Proxima Nova','Plus Jakarta Sans',sans-serif;font-size:1.15rem;font-weight:800;color:#0A2540;margin:0 0 4px;letter-spacing:-0.01em}
+.homegift-line{font-family:'Proxima Nova','Plus Jakarta Sans',sans-serif;font-size:.95rem;color:#5B6170;margin:0;line-height:1.45}
+.homegift-btn{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;padding:13px 26px;border-radius:999px;background:#0A2540;color:#fff;font-family:'Proxima Nova','Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.95rem;text-decoration:none;white-space:nowrap}
+.homegift-btn:hover{background:#13355c}
+@media(max-width:640px){.homegift{padding:0 0 28px}.homegift-inner{flex-direction:column;align-items:stretch;text-align:center;padding:20px;gap:14px;margin:0 16px}.homegift-btn{width:100%}}
+</style>
+    <!-- GIFT BAND (A/B homegift: solo se muestra en B) -->
+    <section class="homegift" id="homegift" hidden>
+        <div class="homegift-inner">
+            <div class="homegift-text">
+                <h2 class="homegift-title">Regala un año de Kinedu</h2>
+                <p class="homegift-line">Un solo pago. Sin suscripción para ti, sin cargos para ellos. Nunca.</p>
+            </div>
+            <a class="homegift-btn" id="homegiftBtn" href="/es/gift?utm_source=home-band&amp;utm_medium=band&amp;utm_campaign=homegift">Regalar Kinedu</a>
+        </div>
+    </section>
+
     <!-- FAQ -->
     <section class="faq" id="faq">
         <div class="section-wrap">
@@ -879,6 +901,24 @@ window.addEventListener('load', function(){
     nl.innerHTML=''; nl.appendChild(f); nl.classList.add('nav-menu-b');
   }catch(e){}
 });
+</script>
+<script>
+/* A/B franja de Gift (8-dic-2026, dale 3 de Paola): ?homegift=a|b fuerza; 50/50 sticky en localStorage.
+   A = sin franja, B = con franja. ab_view y conversion con variant homegift-a|homegift-b, etiqueta 'homegift' en Clarity. */
+(function(){
+  try{
+    var el=document.getElementById('homegift'); if(!el) return;
+    var q=new URLSearchParams(location.search).get('homegift'), v=null;
+    if(q==='a'||q==='b'){ v=q; try{localStorage.setItem('kinedu-homegift',v);}catch(e){} }
+    else{ try{v=localStorage.getItem('kinedu-homegift');}catch(e){} if(v!=='a'&&v!=='b'){ v=Math.random()<0.5?'a':'b'; try{localStorage.setItem('kinedu-homegift',v);}catch(e){} } }
+    if(v==='b') el.hidden=false;
+    var page=location.pathname, lang=(document.documentElement.lang||'en').slice(0,2), tag='homegift-'+v;
+    try{ if(window.clarity) window.clarity('set','homegift',v); }catch(e){}
+    navigator.sendBeacon('/api/track', JSON.stringify({page:page,event:'ab_view',variant:tag,lang:lang}));
+    var b=document.getElementById('homegiftBtn');
+    if(b) b.addEventListener('click', function(){ navigator.sendBeacon('/api/track', JSON.stringify({page:page,event:'conversion',cta:'Home \u2014 Gift band',variant:tag,lang:lang})); });
+  }catch(e){}
+})();
 </script>
 </body>
 
