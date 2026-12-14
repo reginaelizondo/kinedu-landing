@@ -1,32 +1,29 @@
-# Medición · lunes 7 de diciembre de 2026
+# Medición · lunes 14 de diciembre de 2026
 
-Fuente: `weekly-2026-12-07.json` (hoy, sin errores) contra `weekly-2026-11-30.json`. Sitio 7 d, Masterclasses y Gift 14 d, Google 28 d (7-nov al 4-dic).
+Fuente: `weekly-2026-12-14.json` (generado hoy, sin errores) contra `weekly-2026-12-07.json`. Sitio 7 d, Gift y Masterclasses 14 d, Google 28 d (14-nov al 11-dic).
 
-## A/B
-- **Vivo: solo Gift (hero, desde el 30-nov, 7 días).** Menú, herobtn y herocopy ya no se reparten. No hay pruebas "hero" ni "blog" vivas (0 beacons).
-- Gift, clics al checkout por vista: EN A 7.4% (2/27) vs B 9.5% (2/21). ES A 12.1% (4/33) vs B 11.8% (2/17). PT A 0% (0/21) vs B 9.5% (2/21). **Total A 7.4% (6/81) vs B 10.2% (6/59), +37%, p 0.56.** Sin ganadora, sin señal de que B pierda.
-- Muestra: 140 vistas con variante. Faltan ~920 en A y ~940 en B para 1,000. La campaña casi se apagó: vistas de Gift 190 esta semana contra 4,641. Con este ritmo no llega. **Instrucción al Implementador: ninguna.** Si en 14 días no llega a 500 por variante, quitar el reparto y dejar B (no perdió, lleva directo al checkout) previa aprobación de Paola.
-- Menú móvil (B fijo desde el 24-nov): 250 vistas con B, clics 27.6% (69/250). Cerrado, sin acción.
-- Webpromo landing-kinedu 7 d: llegaron 488 (516, -5%), correos 111 (106, +5%), iniciaron 25 (22), **pagadas 7 (4)**, ingreso **$532.79 ($272.18, +96%)**. Mix: 6 de p79-t7 ($486.51) y 1 de p49. Un clic no es una venta: de 488 que llegan, 7 pagan (1.4%). El JSON no trae utm_source=blog.
+## A/B vivos (no hay pruebas "hero" ni "blog"; herobtn y herocopy con 1 vista)
+- **Gift, botón del hero (desde 30-nov, 14 d).** Esta semana A 6.1% (7/115) vs B 15.5% (13/84), **+154%, p 0.03**. Acumulado 2 semanas: A 6.6% (13/196) vs B 13.3% (19/143), +100%, p 0.04. Por idioma (esta semana): EN A 3/43 vs B 8/42, ES A 4/38 vs B 3/21, PT A 0/34 vs B 2/21.
+- Muestra: la variante menor tiene 143 vistas, faltan ~857. **No se declara ganadora** (regla de 1,000). La señal es buena y B no pierde. Gift con 418 vistas al checkout esta semana, la campaña no vuelve: no llegará a 1,000.
+- **Instrucción al Implementador (requiere "dale" de Paola):** como no hay muestra posible, cerrar sin ganadora y **fijar B en el hero de Gift (quitar el reparto, dejar la versión B)**. Es un cambio de Gift, va por el hilo de Recomendaciones.
+- **Gift franja en el home (homegift, desde 8-dic, 6 d, aún no cumple 7).** A 1,701 vistas, B 1,591. Clics a la franja: **3 de 1,591 (0.19%)**. EN 1, ES 2, PT 0. Llegadas a Gift por `utm_source=home-band`: 2. Sin lectura de ganadora: el 21-dic se cumplen 7 d. Solo de B, la franja casi no se toca. Falta el guardrail (Hero Try Free y badges por variante): el JSON no lo separa por variante.
+- Menú móvil (B fijo): 265 vistas, 68 clics (25.7%). Cerrado.
+- Webpromo landing-kinedu (7 d): llegaron 486 (488), correos 114 (111), pagadas **6 (7)**, ingreso **$477.30 ($532.79, -10%)**. De 486 que llegan, 6 pagan (1.2%). Un clic no es una venta. Sin `utm_source=blog` ni `home-band` en el JSON de Web Promos.
 
 ## Recomendaciones de la semana pasada
-- Estratega 30-nov 1 (Gift A/B hero): **se hizo** el 30-nov. Sin lectura por falta de muestra.
-- Estratega 30-nov 2 (precio PT en reales): **se hizo** el 2-dic (R$ 249,90). PT: 1 creada, 0 pagadas, y las vistas de /pt/gift se desplomaron con la campaña. Sin lectura. ES se queda en USD.
-- Estratega 30-nov 3 (CVR de Gift aparte y utm): **se hizo** el 30-nov. Ya sirve (ver abajo). Falta el aviso de errores de consola en /pt/gift: no hay dato de que se revisara.
-- Investigador 3-dic (ES recién nacido, EN pregnancy calculator, ES instrumentos): **se hicieron** el 3-dic. Línea base: ES recién nacido 9 clics, 8,663 impr, pos 9.0 (ventana antes de publicar). Lectura 4-ene.
-- Investigador 26-nov (dolor de pechos ES, garrafa PET PT, lanugo PT): **se hizo** el 1-dic. Dolor de pechos 32 clics (17), 15,323 impr, pos 8.3 (aún casi toda la ventana es anterior).
-- Del 23-nov: nodriza ES 34 clics (28), pos 6.2; animales PT 38 (65), pos 6.5; 1 ano PT 83 (90). Lectura 15 y 21-dic.
+- Estratega 7-dic 1 (PT alimentação saudável): **se hizo** el 8-dic. Sin lectura: la ventana de Google termina el 11-dic. La página sigue en 30 clics (87 antes). Lectura 11-ene.
+- Estratega 7-dic 2 (Best baby development apps): **preview v2 hecho**, noindex, sin competidores. Sin "va" para publicar. chatgpt.com mandó 114 vistas al home EN (113).
+- Estratega 7-dic 3 (franja Gift en home): **se hizo** el 8-dic. Ver homegift arriba.
+- Investigador 3-dic (3 reescrituras): **se publicaron** el 3-dic. Lectura 4-ene y 15-dic. Calculadora ES: 36 clics (42, -14%), pos 9.7. Nodriza ES: 30 (35). PT tamanho do bebê: 52 (47).
 
-## Semana vs semana (>15% marcado)
-- **Sitio 7 d:** visitas 8,076 (12,371, **-35%**), únicos 2,154 (5,963, **-64%**), conversiones 307 (431, **-29%**), CVR 14.3% (7.2%, **+97%**). Causa: la campaña de Gift bajó de 4,641 a 190 vistas. Sin Gift: 7,886 vistas (7,730), CVR por vista 3.55% (3.57%), plano. Gift: 14.2% por vista (n=190).
-- **Google 28 d:** clics 6,848 (6,981 la semana pasada, -2%; 5,508 en el periodo previo, **+24%**), impresiones 1,215,506 (**+37%** vs previo), CTR 0.56%, posición 9.9 (9.4 hace una semana, algo peor). Bing 577 clics (573).
-- **Masterclasses 14 d:** visitors 895 (405, **+121%**), classViews 663 (241, **+175%**), checkoutsStarted 4 (11, **-64%**), purchases 2 (0), revenue $69.91 ($0). Casi todo el alza es "directo" (843 contra 358); email 42 (97, **-57%**). Tráfico directo alto con 4 checkouts: no tomarlo como demanda hasta ver la fuente.
-- **Gift 14 d:** checkout_viewed 836 (273, **+206%**), iniciados 10 (5), creados 10, **pagadas 6 (3, +100%)**, ingreso US$199.96 + CAD 69.99 + MXN 899 (US$169.97 antes). Por idioma: EN 5 pagadas, ES 1, PT 0. Por fuente: in-app 3 y gift-landing 3 pagadas, email 0 y ig 0. Entregados 2 y canjeados 2 de 4 enviados.
-- **Assessment:** iniciados 224 (142, **+58%**), completados 190 (120, **+58%**), compras 100 (55, **+82%**), cuentas 260 (204), trials activos 12 (0). Niños prematuros 92 (15): salto raro, parece cambio de ventana o definición. Webpromo assessment-landing: llegaron 39 (32), correos 3, pagadas 0.
+## Semana vs semana (cambios > 15% en negritas)
+- Sitio: vistas 9,094 (8,162, +11%), únicos 1,962 (2,174, -10%), conversiones **238 (314, -24%)**, CVR 12.1% (14.4%). Sin Gift: 8,984 vistas y **2.42% por vista (3.60%, -33%)**. Hero Try Free 162 (167), App Store 91 (102), **Google Play 57 (74, -23%)**. Instagram dejó de mandar (3,020 a 0).
+- Google 28 d: clics 6,720 (6,286 previos, +7%), impresiones 1.23M, posición **10.3 (9.5)**. Bing 504 clics (540).
+- Gift 7 d (8 al 14-dic): vistas al checkout 418 (545, -23%), pagadas 5 (5), US$149.97 (US$149.97). 14 d: pagadas 10 (6), PT 1 pagada (R$ 249.90 cobrada).
+- Masterclasses 14 d: visitors 849 (895), classViews 660 (663), checkoutsStarted **12 (4, +200%)**, purchases 3 (2), revenue $99.73 ($69.91, +43%). Compras: Baby Sign Language 2, First Aid 1.
+- Assessment: completed 193 (190, +2%), purchases 100 (100), cuentas 277 (260).
+- Webpromo assessment-landing: llegaron 35 (39), correos 4 (3), pagadas 0.
 
-## Para el Analista y el Estratega
-- Gift: el pico de Instagram terminó. Lo que queda paga por in-app y gift-landing. PT sigue sin pagadas.
-- La muestra del A/B de Gift no llega sin campaña. Decidir si se deja corriendo o se fija B.
-- Webpromo landing-kinedu casi duplicó ingreso con menos llegadas: 7 pagadas.
-- Masterclasses: revisar de dónde viene el tráfico directo antes de leerlo como alza.
-- Lecturas pendientes: 15-dic y 21-dic (Google), 4-ene (recién nacido, calculator, instrumentos).
+## Alertas
+- **CVR del sitio sin Gift cayó 33%**: coincide con el fin de Instagram y más vistas de blog (más tráfico de lectura). No hay cambio de sitio que lo explique. El Analista debe separar home y blog.
+- Google Play -23% y posición de Google 0.8 más baja: vigilar.
