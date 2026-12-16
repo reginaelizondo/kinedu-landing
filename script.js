@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (loadingLang[lang]) return;
             loadingLang[lang] = true;
             const s = document.createElement('script');
-            s.src = '/translations-' + lang + '.js?v=1007a';
+            s.src = '/translations-' + lang + '.js?v=1216a';
             s.onload = cb;
             document.head.appendChild(s);
         }

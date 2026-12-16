@@ -118,6 +118,10 @@
       "destination": "/experts.html"
     },
     {
+      "source": "/work-with-us",
+      "destination": "/work-with-us.html"
+    },
+    {
       "source": "/es/articles.html",
       "destination": "/es/articles.html"
     },
