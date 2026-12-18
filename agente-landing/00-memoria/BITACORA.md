@@ -2,7 +2,7 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-08 13:33.
+Última actualización: 2026-12-18 10:38.
 
 
 ## Semana del 2026-12-07
