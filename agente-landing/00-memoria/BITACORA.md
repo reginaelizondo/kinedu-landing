@@ -2,8 +2,14 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-18 10:38.
+Última actualización: 2026-12-18 11:05.
 
+
+## Semana del 2026-12-14
+
+- 🔧 **2026-12-18-01** · Contenido · 3 previews de contenido (PT balbuciar, ES maternal, ES 2 años)  _(Implementador)_
+  - _estado: preview · commit b0175c5 · medir: 2027-01-20 · ⏳ por medir_
+  - Reescrituras aprobadas con dale todo de Paola, noindex y sin enlazar hasta el va. Se mide en Search Console 28 d después de publicar.
 
 ## Semana del 2026-12-07
 
