@@ -1,5 +1,8 @@
 # Aprendizajes de Marina
 
+Reglas cortas que Marina debe leer ANTES de actuar. Se suben desde la bitácora cuando una medición deja una lección. No repetir lo que ya está aquí.
+
+- **[SEO]** Una lectura de Search Console a 28 d no vale sin mirar el control y el blog total: el 21-dic el control cayó 45% y el blog 20%, así que ninguna reescritura se puede atribuir sola. _(anotado 2026-12-21)_
 - **[SEO]** Correo de Search Console "Página con redirección" (páginas de sitemap sin indexar) = casi siempre efecto esperado de NUESTROS 301 de consolidación, NO un problema. Verificar antes de alarmar: (1) el sitemap solo trae URLs destino; (2) muestra de ~40 URLs del sitemap, todas 200 (alguna 301 = fuga, sacarla del sitemap); (3) cruzar las marcadas con `vercel.json`. Si cuadra: Google indexa el destino, es correcto; reportar como ruido bueno y aclarar que NO es parte de la caída (esa es algorítmica). Mismo criterio para avisos de "404" (cruzar con tráfico antes de 301) y "Rastreada/Alternativa canónica" (contenido delgado → consolidación). _(anotado 2026-10-22)_
 Reglas cortas que Marina debe leer ANTES de actuar. Se suben desde la bitácora cuando una medición deja una lección. No repetir lo que ya está aquí.
 

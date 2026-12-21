@@ -2,8 +2,12 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-18 11:05.
+Última actualización: 2026-12-21 09:32.
 
+
+## Semana del 2026-12-21
+
+- 💡 **2026-12-21-01** · SEO · Una lectura de Search Console a 28 d no vale sin mirar el control y el blog tota  _(Marina)_
 
 ## Semana del 2026-12-14
 
@@ -55,14 +59,17 @@ Registro único de lo que hace el agente de la landing. Generado desde `bitacora
 ## Semana del 2026-11-23
 
 - 🔧 **2026-11-24-01** · Contenido · Publicados nodriza ES y cobertor PT (va de Paola)  _(Implementador)_
-  - _estado: publicado · commit pendiente · medir: 2026-12-21 · ⏳ por medir_
+  - _estado: publicado · commit pendiente · medir: 2026-12-21 · ➖ neutral_
   - Reescrituras sobre su URL viva, sin noindex, dateModified 2026-11-24. Se mide CTR y clics por URL en Search Console 28 d antes y despues; control atividades-maternal.
+  - **Resultado:** 21-dic: ES nodriza 26 clics (42, -38%), pos 6.5; cobertor PT fuera del top 40. El control maternal cae -45% y el blog total -20%: sin mejora visible.
 - 🔧 **2026-11-24-02** · Landing · Menu movil B fijo (dale 1 de Paola)  _(Implementador)_
-  - _estado: publicado · commit pendiente · medir: 2026-12-22 · ⏳ por medir_
+  - _estado: publicado · commit pendiente · medir: 2026-12-22 · ➖ neutral_
   - Se apaga el reparto A/B del menu movil y B queda para todos. Esperado: clics por apertura cerca de 32% y CVR del sitio (13.7%) sin bajar.
+  - **Resultado:** 21-dic: menú B fijo, 238 vistas y 62 clics (26.1%) contra 32% esperado; CVR del sitio 11.7% (12.7%). Cerrado, sin efecto claro.
 - 🔧 **2026-11-24-03** · SEO · Title y meta de 2 paginas PT (1 ano y animais)  _(Implementador)_
-  - _estado: publicado · commit pendiente · medir: 2026-12-21 · ⏳ por medir_
+  - _estado: publicado · commit pendiente · medir: 2026-12-21 · ➖ neutral_
   - Solo metas, sin tocar el cuerpo. Esperado: CTR por URL arriba con posicion igual (hoy ~1.7% y ~1.0%).
+  - **Resultado:** 21-dic: PT atividades-criancas-1-ano 77 clics (80, -4%), atividades-sobre-animais 15 (63, -76%); control atividades-maternal 70 (127, -45%). Sin efecto atribuible; el blog total bajó 20% en 28 d.
 - 🔧 **2026-11-25-01** · Infra · track.js descarta vistas cuyo referrer es la misma página  _(Implementador)_
   - _estado: publicado · commit 48f6f01 · medir: 2026-12-02 · ✅ win_
   - Los picos del home (10, 14, 16, 20-nov) eran una máquina recargando el home con referrer www.kinedu.com y únicos planos. Regla sin memoria: pageview con referrer kinedu.com y mismo path se descarta. Esperado: sin picos de vistas con únicos planos; costo: se pierde la recarga legítima del mismo URL.
@@ -71,8 +78,9 @@ Registro único de lo que hace el agente de la landing. Generado desde `bitacora
 ## Semana del 2026-11-16
 
 - 🔧 **2026-11-17-01** · SEO · Publicadas 3 reescrituras: calculadora ES, mãos fechadas PT, tamanho do bebê PT  _(Implementador)_
-  - _estado: publicado · commit pendiente · medir: 2026-12-15 · ⏳ por medir_
+  - _estado: publicado · commit pendiente · medir: 2026-12-15 · ➖ neutral_
   - va de Paola 17-nov; reemplazan las URLs vivas, sin 301, dateModified 2026-11-17. Medir clics y CTR en GSC 28 dias antes/despues.
+  - **Resultado:** 21-dic: calculadora ES 22 clics (55, -60%, pos 9.9), tamanho do bebê PT 47 (48), mãos fechadas fuera del top 40. Sin mejora; blog total -20%.
 - 🔧 **2026-11-18-01** · Landing · Hero fijo naranja + today, definicion Kinedu es en HTML crudo, fuente ACOG Naegele  _(Implementador)_
   - _estado: publicado · commit b9a378ac · medir: 2026-12-16 · ⏳ por medir_
   - Paola dijo dale todo (18-nov). Cierra A/B herocopy/herobtn sin ganadora (p 0.52 y 0.41); definicion bajo el hero EN/ES/PT para AEO; calculadora ES cita ACOG CO 700. Medir CVR hero >=13% y aeo_audit sin 0 definiciones.
