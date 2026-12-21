@@ -2,12 +2,21 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-21 09:32.
+Última actualización: 2026-12-21 13:48.
 
 
 ## Semana del 2026-12-21
 
 - 💡 **2026-12-21-01** · SEO · Una lectura de Search Console a 28 d no vale sin mirar el control y el blog tota  _(Marina)_
+- 🔧 **2026-12-21-02** · Gift · Gift: B fijada en el hero (EN/ES/PT)  _(Implementador)_
+  - _estado: publicado · commit 0ea029c · medir: 2027-01-04 · ⏳ por medir_
+  - Se quitó el reparto A/B; el botón directo al checkout (Gift a full year / Regalar un año / Presentear um ano) va en el HTML para todos. B 15.3% vs A 6.7%, p 0.003, sin ganadora formal por muestra. Esperado: más clics a checkout y pagadas en /api/gift.
+- 🔧 **2026-12-21-03** · SEO · PT atividades-bebe-3-meses y bebe-dorme-de-boca-aberta: title, meta, Resposta rápida, FAQ  _(Implementador)_
+  - _estado: publicado · commit 0ea029c · medir: 2027-01-18 · ⏳ por medir_
+  - Clics 72 a 46 y 128 a 72 con posición estable; nuevo title y meta, respuesta rápida y FAQ (3 preguntas en el primero). Esperado: recuperar CTR. Control atividades-maternal.
+- 🔧 **2026-12-21-04** · Contenido · Publicados balbuciar PT, maternal ES y 2 años ES  _(Implementador)_
+  - _estado: publicado · commit 8af20bb · medir: 2027-01-18 · ⏳ por medir_
+  - Reescrituras aprobadas con va de Paola, misma URL, fechas originales, Actualizado 21-dic. Esperado +70 a 85 clics por mes en conjunto.
 
 ## Semana del 2026-12-14
 
