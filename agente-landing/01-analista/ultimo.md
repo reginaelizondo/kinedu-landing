@@ -1,64 +1,69 @@
-# Analista · reporte semana del 18 de diciembre de 2026
+# Analista · semana del 21 de diciembre de 2026
 
-Fuente: weekly-2026-12-18.json (sin errores) contra weekly-2026-12-14.json. PDF: ~/Downloads/Reportes-Lunes/reporte-2026-12-18.pdf
+Fecha: 2026-12-21. Pull sin errores. Detalle: ~/Downloads/Reportes-Lunes/reporte-2026-12-21.pdf
 
 ## Cinco líneas
-1. Sitio 7 d: 6,082 vistas (9,696, -37%), 1,868 únicos (2,034, -8%), 210 conversiones (287, -27%). Sin Gift, CVR por vista 3.29% (2.65%, +24%).
-2. Google 28 d: 6,104 clics (6,949, -12%), CTR 0.52% (0.59%), posición 10.6 (9.4). Home -116 clics, /es -144 y la consulta "kinedu" -194.
-3. Webpromo landing-kinedu: 446 llegaron (486), 98 correos (114), 24 iniciaron (26), 3 pagadas (6), $237.33 ($477.30, -50%). Pagan 0.67% de los que llegan (1.23%).
-4. Masterclasses 14 d: 793 visitantes (849), 610 vistas de clase (660), 9 checkouts (12), 2 compras (3), $60.96 ($99.73). 758 llegan directo y miran 1.04 páginas por visitante.
-5. Gift 14 d: 913 vistas al checkout (960), 9 pagadas (10), 6 canjeadas (6). Gift hero 7 d: B 24.6% (15/61) vs A 6.9% (7/101), sin muestra para decidir. Assessment: 231 iniciados, 195 completados, 100 compras (sin cambio).
+1. Sitio 7 d: **5,148** vistas (9,420, -45%), 1,702 únicos (2,030, -16%), 199 conversiones (257, -23%). Sin Gift, la conversión por vista fue **3.68%** (2.52%, +46%).
+2. Google 28 d: **5,771** clics (6,999, -18%), posición 11.2 (9.3), CTR 0.52% (0.59%). /es perdió 181 clics (-39%), el home 114 y el blog completo cayó **20%** (3,812 vs 4,760).
+3. Webpromo landing-kinedu 14 d: **437** llegaron (486), 95 dejaron correo (114), 25 iniciaron (26), **4 pagaron** (6), $314.50 ($477.30). Pagan 0.92% de los que llegan (1.23%).
+4. Masterclasses 14 d: 818 visitantes (849), 651 vieron una clase (660), 7 iniciaron pago (12), **2 compras** (3), $61.52 ($99.73) y 1 reembolso de $29.99. 813 llegan directo y miran 1.05 páginas.
+5. Gift 14 d: 9 pagos iniciados (13), **8 pagadas** (10), 4 canjeadas (6). Botón del hero, acumulado: B 15.3% (29/190) vs A 6.7% (18/268), p 0.003, aún sin las 1,000 vistas por variante.
 
-## Embudo (esta semana, antes)
-| Área | Llegar | Interesarse | Tocar un CTA | Empezar | Pagar |
+## Embudo (esta ventana, entre paréntesis la anterior)
+| Área | Llegar | Interesarse | Empezar | Pagar | Ingreso |
 |---|---|---|---|---|---|
-| Sitio 7 d | 1,868 únicos (2,034) | 6,082 vistas (9,696) | 210 conversiones (287) | n/d | n/d |
-| Webpromo landing-kinedu | 446 llegaron (486) | 98 correos (114), 22.0% (23.5%) | n/d | 24 iniciaron (26), 24.5% de correos (22.8%) | 3 pagadas (6), $237.33 ($477.30) |
-| Webpromo assessment-landing | 29 (35) | 2 correos (4) | n/d | 1 (1) | 0 (0) |
-| Webpromo assessment-meta | 0 (0) | 0 (0) | n/d | 0 (0) | 0 (0) |
-| Masterclasses 14 d | 793 visitantes (849) | 610 vistas de clase (660), 77% | 164 clics (117) | 9 checkouts (12), 1.5% de vistas | 2 compras (3), $60.96 ($99.73) |
-| Gift 14 d | 913 vistas al checkout (960) | n/d | 12 iniciaron el pago (13) | 12 creadas (14) | 9 pagadas (10), 6 canjeadas (6) |
-| Assessment (ventana del pull) | 282 cuentas (277) | 231 iniciados (228) | n/d | 195 completados (193), 84.4% (84.6%) | 100 compras (100) |
+| Sitio kinedu.com (7 d) | 1,702 únicos (2,030) | 5,148 vistas (9,420) | sin dato en el sitio | sin dato en el sitio | n/d |
+| Webpromo landing-kinedu (14 d) | 437 (486) | 95 correos (114), 21.7% (23.5%) | 25 iniciaron (26), 26.3% de correos (22.8%) | 4 (6), 16.0% de iniciaron (23.1%) | $314.50 ($477.30) |
+| Webpromo assessment-landing (14 d) | 34 (35) | 2 correos (4) | 1 (1) | 0 (0) | $0 ($0) |
+| Webpromo assessment-meta (14 d) | 0 (0) | 0 (0) | 0 (0) | 0 (0) | $0 ($0) |
+| Masterclasses (14 d) | 818 visitantes (849) | 651 vieron clase (660) | 7 iniciaron pago (12) | 2 compras (3) | $61.52 ($99.73) |
+| Gift (14 d) | 852 vieron checkout (960) | n/d | 9 iniciaron (13), 9 creadas (14) | 8 pagadas (10), 4 canjeadas (6) | USD 299.94, BRL 249.90, EUR 59.99 |
+| Assessment (acumulado) | 286 cuentas (277) | 281 niños (276) | 233 iniciados (228), 196 completos (193) | 100 compras (100) | n/d |
 
 ## Google 28 d
-| Métrica | Actual | Previo | Cambio |
+| Métrica | Actual | Anterior | Cambio |
 |---|---|---|---|
-| Clics | 6,104 | 6,949 | -12% |
-| Impresiones | 1,166,663 | 1,174,422 | -0.7% |
-| CTR | 0.52% | 0.59% | -0.07 pp |
-| Posición | 10.56 | 9.42 | peor 1.14 |
-| Blog / resto | 4,094 / 1,686 | 4,769 / 1,818 | -14% / -7% |
-Bajan: /es -144, home -116, PT alimentação saudável -56 (-73%), PT atividades-maternal -52, PT bebê dorme de boca aberta -51. Suben: /app/tap +39 (nueva), PT mãos fechadas +33, /app/login +31.
+| Clics | 5,771 | 6,999 | -17.5% |
+| Impresiones | 1,103,852 | 1,196,385 | -7.7% |
+| CTR | 0.523% | 0.585% | -0.06 pp |
+| Posición media | 11.18 | 9.33 | 1.85 más abajo |
+| Blog (clics) | 3,812 | 4,760 | -19.9% |
+| Resto del sitio (clics) | 1,677 | 1,851 | -9.4% |
 
-## Clarity 3 d
-| Métrica | Ahora | Antes |
+## Clarity (pull de 3 días)
+| Métrica | Hoy | 14-dic |
 |---|---|---|
-| Sesiones | 8,261 | 9,589 |
-| Scroll | 46.3% | 43.8% |
-| Clics muertos | 2.02% | 1.59% |
-| Quick backs | 0.88% | 0.59% |
-| Errores de script | 4.14% | 4.69% |
-| Rage | 0.08% | 0.03% |
+| Sesiones (ventana de 3 días) | 7,545 | 9,589 |
+| Sesiones de bots | 1,220 | 878 |
+| Scroll medio | 45.3% | 43.8% |
+| Clics muertos (% de sesiones) | 2.20% (309) | 1.59% (293) |
+| Quick backs (% de sesiones) | 0.81% (81) | 0.59% (72) |
+| Rage clicks (% de sesiones) | 0.07% (14) | 0.03% (18) |
+| Errores de script (% de sesiones) | 3.95% (330) | 4.69% (517) |
+| Tiempo en página (total / activo) | 67 s / 21 s | 62 s / 20 s |
 
 ## Masterclasses 14 d
-| Visitantes | Vistas de clase | Checkouts | Compras | Revenue |
-|---|---|---|---|---|
-| 793 (849) | 610 (660) | 9 (12) | 2 (3) | $60.96 ($99.73) |
-Rebota: 1.04 vistas por visitante, 96% directo, 1.5% de vistas de clase llega a checkout.
+| Etapa | Ahora | Antes |
+|---|---|---|
+| Visitantes | 818 | 849 |
+| Vistas de la portada | 64 | 94 |
+| Vieron una clase | 651 | 660 |
+| Iniciaron pago | 7 | 12 |
+| Compras | 2 | 3 |
+| Ingreso | $61.52 | $99.73 |
+| Reembolsos | 1 ($29.99) | 0 |
 
-## Gift y assessment
-Gift 14 d: 913 vistas al checkout (960), 12 iniciaron, 9 pagadas (10), 6 canjeadas. EN 8 pagadas, PT 1, ES 0.
-Assessment: 231 iniciados, 195 completados (84.4%), 100 compras (sin cambio).
-
-## Estado de cada A/B
-- Gift hero (7 d): A 6.9% (7/101) vs B 24.6% (15/61). Sin muestra, sin ganadora. Acumulado Medidor 14-dic: A 6.6% vs B 13.3%, p 0.04.
-- homegift: A 2,406 vistas 0 clics, B 2,260 vistas 3 clics (0.13%). Cumple 7 d el 21-dic.
-- Menú móvil: cerrada, B fijo (245 vistas, 58 clics).
-- herobtn, herocopy: cerradas. hero, blog: sin datos.
+## A/B
+- Gift hero: vivo. Acumulado A 6.7% (18/268) vs B 15.3% (29/190), p 0.003. Sin muestra (faltan ~810 vistas). Sin ganadora.
+- Homegift: vivo. B 6 clics en 2,616 vistas (0.23%). Sin métrica de CVR del home. Sin ganadora.
+- Menú móvil: cerrada, B fijo (26.1%).
+- herobtn / herocopy: cerradas, sin tráfico. hero / blog: sin datos.
 
 ## Anomalías
-- Vistas del sitio -37% con únicos -8%.
-- Google posición 10.56 (9.42); /es de 2.7 a 5.9.
-- Webpromo landing-kinedu: 3 pagadas (6), revenue -50%.
-- Assessment: 100 compras sin moverse desde el 7-dic.
-- Faltan placements promo-holiday-meta y promo-minimal; topPages arrastra la semana anterior; Medidor de hoy no existe (ultimo.md del 14-dic).
+- Vistas del sitio -45% con únicos -16%: la semana pasada tenía 4.6 páginas por visita; esta, 3.0. Causa sin confirmar.
+- Google: clics -18%, posición 1.9 más abajo. /es -39% (posición 3.3 a 5.5) y home -11% (3.9 a 5.8). No hay cambio del sitio que lo explique; puede ser estacional.
+- La consulta "kinedu" cayó 21% (1,083 a 855 clics) con posición estable en 1.2: menos búsquedas de marca.
+- Blog -20% (3,812 vs 4,760 clics). 11 páginas con caída mayor a 20% y más de 50 clics antes; 6 de ellas son /pt/blog.
+- Webpromo landing-kinedu: pagadas 4 (6, -33%), ingreso -34%; correos -17%.
+- Masterclasses: pagos iniciados 7 (12, -42%), ingreso -38%, 1 reembolso de $29.99 (4 en total histórico).
+- Clarity: sesiones de bots 1,220 (878, +39%); clics muertos 2.20% (1.59%) y quick backs 0.81% (0.59%) subieron. guia.kinedu.com concentra 50 de 330 errores de script en la muestra por URL.
