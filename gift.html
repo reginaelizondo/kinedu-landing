@@ -320,7 +320,7 @@ footer a{color:var(--body)}
     <div class="kick pink"><i></i>The Kinedu gift</div>
     <h1>They'll forget the onesies.<br>They'll use this <span class="blue">every day.</span></h1>
     <p>Give a new parent a year of knowing exactly what to do: daily activity plans, live classes with pediatricians and sleep experts, and milestone tracking for their baby.</p>
-    <a href="#plans" class="btn orange">Gift Kinedu now <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    <a href="https://webpromo.kinedu.com/gift/checkout?lang=en" data-checkout class="btn orange">Gift a full year <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
     <div class="hero-price">One payment &middot; <b>They&#39;re never charged</b> &middot; Nothing renews</div>
     <div class="hero-sub">Delivered by email · Schedule it for the big day</div>
     <div class="occasions">
@@ -475,7 +475,7 @@ footer a{color:var(--body)}
   <p>Two minutes now. A year of confidence for them.</p>
   <a href="#plans" class="btn orange">Gift Kinedu now <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 </section>
-<div class="mcta"><a href="#plans" class="btn orange">Gift Kinedu now</a></div>
+<div class="mcta"><a href="https://webpromo.kinedu.com/gift/checkout?lang=en" data-checkout class="btn orange">Gift a full year</a></div>
 </main>
 <footer class="footer">
         <div class="footer-wrap">
@@ -522,23 +522,7 @@ footer a{color:var(--body)}
 
 <script>
 // Checkout language follows the page path: /gift → en, /es/gift → es, /pt/gift → pt
-// A/B del hero de Gift (30-nov-2026, "dale 1"): 50/50 sticky en localStorage, ?gift=a|b fuerza la variante.
-// B: el botón del hero y de la barra móvil va directo al checkout con el texto "Gift a full year". A es la página de siempre.
-var giftVar = (function(){
-  try {
-    var f = new URLSearchParams(location.search).get('gift');
-    if (f === 'a' || f === 'b') { localStorage.setItem('kinedu-gift-ab', f); return f; }
-    var v = localStorage.getItem('kinedu-gift-ab');
-    if (v !== 'a' && v !== 'b') { v = Math.random() < 0.5 ? 'a' : 'b'; localStorage.setItem('kinedu-gift-ab', v); }
-    return v;
-  } catch (e) { return 'a'; }
-})();
-if (giftVar === 'b') {
-  document.querySelectorAll('.hero a.btn.orange, .mcta a.btn').forEach(function(a){
-    a.setAttribute('data-checkout', ''); a.removeAttribute('href');
-    var svg = a.querySelector('svg'); a.textContent = 'Gift a full year'; if (svg) { a.appendChild(document.createTextNode(' ')); a.appendChild(svg); }
-  });
-}
+var giftVar = 'b'; // B fijada el 21-dic-2026 ("dale todo" de Paola): ya no hay reparto ni ?gift=
 try { window.clarity && clarity('set', 'giftab', giftVar); } catch (e) {}
 
 (function(){
