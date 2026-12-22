@@ -82,9 +82,10 @@ fbq('track', 'PageView');
 .ww-err{grid-column:1/-1;display:none;background:#FDEBD8;color:#B4531F;border-radius:10px;padding:10px 14px;font-size:.9rem}
 .ww-submit{grid-column:1/-1}
 .ww-submit .ww-btn{width:100%}
-.ww-ok{display:none;text-align:center;padding:20px 6px}
+.ww-ok{display:none;text-align:center;margin-top:22px;padding:26px 18px;background:#EEF9F0;border:1.5px solid #BFE5C8;border-radius:18px;outline:none}
+.ww-sent .ww-grid{opacity:.45;pointer-events:none}
 .ww-ok .ww-ico{width:62px;height:62px;border-radius:50%;background:#E4F6E7;color:#23803A;font-size:30px;line-height:62px;margin:0 auto 16px;font-weight:800}
-.ww-ok h2{margin:0 0 8px}
+.ww-ok h2{margin:0 0 8px;text-wrap:balance}
 .ww-ok p{color:#52607A;max-width:46ch;margin:0 auto;line-height:1.6}
 .ww-msg{display:none}
 .ww-hide{display:none!important}
@@ -247,7 +248,7 @@ fbq('track', 'PageView');
                     <div class="ww-submit"><button type="submit" class="ww-btn" id="wwBtn"><span data-i18n="ww.submit">Send my info</span></button></div>
                 </div>
             </form>
-            <div class="ww-ok" id="wwOk" role="status">
+            <div class="ww-ok" id="wwOk" role="status" tabindex="-1">
                 <div class="ww-ico">&#10003;</div>
                 <h2 data-i18n="ww.ok.title">Thank you! We got your info.</h2>
                 <p data-i18n="ww.ok.body">If a project fits your profile, our partnerships team will write to the email you shared.</p>
@@ -392,9 +393,13 @@ fbq('track', 'PageView');
         }).then(function (r) {
           if (r.ok) {
             track('Work with us: sent' + (styleSel === 'video' ? ' (video)' : ''));
-            form.style.display = 'none';
-            $('wwOk').style.display = 'block';
-            $('apply').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            /* El formulario se queda en su lugar (bloqueado) y el "gracias" sale donde estaba el botón:
+               si se esconde, la página se encoge, brinca y parece que no se envió. */
+            form.classList.add('ww-sent');
+            Array.prototype.forEach.call(form.elements, function (el) { el.disabled = true; });
+            btn.style.display = 'none'; $('wwProg').style.display = 'none';
+            var ok = $('wwOk'); ok.style.display = 'block';
+            try { ok.focus({ preventScroll: true }); ok.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e2) {}
             return;
           }
           if (r.status === 400) return fail(txt('wwMsgRequired'), 'invalid');
