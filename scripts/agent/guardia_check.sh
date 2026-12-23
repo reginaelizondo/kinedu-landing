@@ -36,3 +36,6 @@ git fetch origin -q 2>&1 | tail -2
 head=$(git rev-parse origin/main)
 state=$(gh api "repos/reginaelizondo/kinedu-landing/commits/${head}/status" --jq .state 2>/dev/null || echo "sin-dato")
 echo "  main ${head:0:9} -> ${state}"
+
+echo "=== Licencias de fotos (candado: toda imagen del sitio registrada) ==="
+python3 scripts/imagenes/auditar_licencias.py 2>&1 | sed 's/^/  /'
