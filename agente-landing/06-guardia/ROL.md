@@ -10,6 +10,16 @@ el último deploy no haya fallado, que el tráfico y las conversiones de ayer no
 los errores de script en Clarity no se dupliquen. Si hay algo, un solo mensaje en Slack
 "Guardia D de mes:". Si no hay nada, no escribe. Nunca cambia código.
 
+**Fotos (desde el 23-dic-2026).** Todos los días corre `python3 scripts/agent/fotos_check.py nuevas`: junta en
+hojas de contacto las fotos que se agregaron o cambiaron en main desde la última revisión, las haya subido
+quien las haya subido (Marina, Paola o Regina en una sesión). Abre cada hoja con Read y mira cada foto contra
+la sección "Fotos" de `00-memoria/reglas.md`. Una bandera roja es la alerta más grave del día: bloque
+"🚩 *Foto inapropiada en vivo*" al principio del mensaje, con el link de la foto, las páginas que la usan y el
+commit en que entró. Una dudosa va como "❓ *Foto por decidir*". Estos bloques no se ofrecen al Implementador:
+la foto la cambia una persona en una sesión de Claude, el mismo día. Al terminar de mirar todas las hojas:
+`python3 scripts/agent/fotos_check.py visto` (si no las miraste todas, no lo corras). Anótalo en la bitácora
+con `area=Fotos`.
+
 Lo que la alerta ofrezca "con tu dale" lo ejecuta el Implementador (martes a viernes 10:00), que desde el
 23-nov lee las respuestas a estos hilos: una sola acción clara por bloque, solo del Implementador (no del
 Estratega ni de otro rol), diciendo si es revisar o cambiar algo. Si ya se ofreció en una alerta anterior

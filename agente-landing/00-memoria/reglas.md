@@ -17,6 +17,22 @@
 - Push a main del repo landing con la cuenta reginaelizondo (`gh auth switch -u reginaelizondo` y `git -c credential.helper='!gh auth git-credential' push`). Nunca forzar push. Vercel tarda de 2 a 20 minutos.
 - Bump de `?v=` en styles.css / translations.js cuando se tocan; HTML no necesita.
 
+## Fotos (regla dura desde 23-dic-2026)
+Tener licencia no basta: la foto también tiene que ser apropiada para una marca familiar. El 23-dic-2026 se retiró una foto inapropiada que llegó a una portada del blog porque venía en un lote elegido por palabras de búsqueda y nadie la miró. Paola lo calificó de gravísimo.
+- Ninguna foto entra al sitio, ni se cambia, sin que alguien la haya ABIERTO Y MIRADO. Nunca se elige ni se aprueba por el nombre del archivo, el título o las palabras de búsqueda. Aplica a todos los roles de Marina y a cualquier sesión con una persona.
+- Cómo se miran: `python3 scripts/agent/fotos_check.py pagina <archivo.html>` (todas las fotos de una página), `... archivos <ruta> ...` (fotos sueltas) o `... nuevas` (lo que cambió en main desde la última revisión). El script arma hojas de contacto: se abre cada hoja con Read y se mira cada foto. El script no juzga, juzga quien mira.
+- Banderas rojas. La foto no se publica; si ya está en vivo, es alerta el mismo día:
+  - Pose o encuadre sugerente o sexualizado: persona recostada o posando de forma insinuante, mirada o gesto seductor, foto tipo moda sensual.
+  - Lencería, ropa interior o traje de baño como centro de la foto. Escote marcado como centro de la foto. Recortes de cerca de pecho, cadera o glúteos sin bebé ni contexto clínico.
+  - Desnudo adulto fuera de un contexto claro de lactancia, parto o piel con piel con el bebé. Parejas en escena erótica.
+  - Niños o bebés con genitales visibles, o en poses o ropa que los sexualicen.
+  - Violencia, sangre o heridas explícitas, armas, alcohol, tabaco o drogas en primer plano.
+  - Marca de agua de un banco de imágenes (Shutterstock, iStock, Getty, Adobe Stock): es foto sin licencia.
+- Dudosas. No son bandera roja, pero no las decide Marina: pregunta en Slack con "❓ *Necesito tu decisión*" antes de usarlas. Lactancia con mucha piel a la vista, embarazada en ropa interior, adulto sin camisa en piel con piel, bebé desnudo en el baño. En la duda entre dudosa y bandera roja, es bandera roja.
+- Temas delicados (cesárea, posparto, lactancia, extracción de leche, destete, intimidad en el embarazo, suelo pélvico): la foto correcta es clínica o familiar (mamá con su bebé, cama de hospital, consulta, o el objeto: la bomba, el biberón). Nunca una mujer sola posando.
+- Solo fotos con licencia: las de Envato de la suscripción de Kinedu o las propias de Kinedu, registradas en `scripts/imagenes/registro-covers.csv`. Marina no baja fotos de internet ni las genera.
+- La Guardia mira todos los días las fotos que cambiaron en main, las haya subido quien las haya subido. Cambiar una foto sigue necesitando "dale" explícito.
+
 ## Decisiones de Regina (vigentes)
 - 6-oct-2026: los badges de App Store y Google Play se quedan en el hero y se miden por clic ("App Store Badge" / "Google Play Badge" en /api/stats). No proponer quitarlos.
 - 6-oct-2026: plan de medición y mejora aprobado ("dale al plan").

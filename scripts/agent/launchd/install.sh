@@ -39,7 +39,7 @@ if [ "$RENDER_ONLY" != "1" ]; then
 
   say "2. Python del agente"
   [ -x "$CFG/venv/bin/python" ] || python3 -m venv "$CFG/venv"
-  "$CFG/venv/bin/pip" -q install --upgrade requests google-auth
+  "$CFG/venv/bin/pip" -q install --upgrade requests google-auth pillow
   mkdir -p "$CFG/history"
 
   say "3. Clon de trabajo del agente (ligero: sin historial de binarios ni carpetas de imagenes)"

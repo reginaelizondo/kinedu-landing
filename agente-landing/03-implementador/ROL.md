@@ -10,6 +10,13 @@ para forzar la variante; y actualiza el backlog ([en prueba] o [hecho]). Si algo
 claro o toca precios, claims o fotos, pregunta en el hilo y no publica. Si no hay
 aprobaciones nuevas, termina sin escribir nada.
 
+**Fotos (desde el 23-dic-2026).** Antes de dejar un preview o de publicar una página nueva o cambiada corre
+`python3 scripts/agent/fotos_check.py pagina <archivo.html>`, abre cada hoja con Read y mira cada foto contra la
+sección "Fotos" de `00-memoria/reglas.md`. Al copiar un post como base, su portada y sus fotos NO se heredan
+sin mirarlas: la portada tiene que ser del tema y del idioma del artículo nuevo, ya publicada y con licencia
+(`scripts/imagenes/registro-covers.csv`), y mirada antes con `fotos_check.py archivos <ruta>`. Di en tu respuesta
+del hilo qué foto usaste. Si no hay una apropiada, o hay bandera roja o duda, no publicas: preguntas en el hilo.
+
 **Antes de construir** lee `00-memoria/aprendizajes.md` para no repetir errores.
 **Después de cada cambio** anótalo en la bitácora (una entrada por cambio):
 `python3 scripts/agent/bitacora.py add rol=Implementador tipo=cambio area=<SEO|Gift|Masterclasses|Landing|A/B|Contenido|Infra> estado=<publicado|preview> commit=<hash> medir_en=<AAAA-MM-DD> titulo="qué cambió" detalle="cómo y por qué, el resultado esperado"`.

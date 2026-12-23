@@ -127,6 +127,18 @@ Go to **https://elements.envato.com** and download exactly **80 photos** — one
 ❌ No dark/dramatic lighting  
 ❌ No stock agency watermarks  
 
+## Brand safety: look at every photo before saving it (hard rule)
+Kinedu is a family brand. A licensed photo can still be wrong for it. Open each candidate at full size and reject it if it shows:
+❌ A suggestive or sexualized pose or framing (a woman lying down or posing alone, a seductive look, glamour style)  
+❌ Lingerie, underwear or swimwear as the subject; prominent cleavage; close crops of chest, hips or buttocks  
+❌ Adult nudity outside a clear breastfeeding, birth or skin-to-skin context; erotic couple scenes  
+❌ Children with visible genitals  
+❌ Blood, wounds, weapons, alcohol or tobacco  
+
+For sensitive topics (C-section, postpartum, breastfeeding, pumping, weaning, intimacy in pregnancy) pick a clinical or family scene: a mom with her baby, a hospital bed, a doctor visit, or the object itself (pump, bottle). Never a woman posing alone.
+
+Never pick a photo from its title or the search words alone. Full rule: `agente-landing/00-memoria/reglas.md`, section "Fotos". Before the photos go live they are looked at again with `python3 scripts/agent/fotos_check.py archivos <files>`.
+
 ---
 
 ## After downloading all 80 photos

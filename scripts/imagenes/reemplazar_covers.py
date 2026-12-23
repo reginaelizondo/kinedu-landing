@@ -1,9 +1,14 @@
 """Reemplaza fotos de stock del blog por fotos licenciadas de blog-photos/.
 
-Uso: python3 scripts/imagenes/reemplazar_covers.py scripts/imagenes/ENVATO_LOTE_2.md [--apply]
+Uso: python3 scripts/imagenes/reemplazar_covers.py scripts/imagenes/ENVATO_LOTE_2.md [--apply [--fotos-revisadas]]
 Lee la tabla del lote (columnas "Guardar como" y "Reemplaza a"). Las filas cuya
 foto todavía no está en blog-photos/ se saltan, así que se puede correr con un
-lote a medio descargar. Sin --apply solo simula."""
+lote a medio descargar. Sin --apply solo simula.
+
+Las fotos se MIRAN antes de publicarlas (agente-landing/00-memoria/reglas.md, sección
+"Fotos"): --apply solo, sin --fotos-revisadas, arma las hojas de contacto del lote y se
+detiene sin tocar nada. --fotos-revisadas es la palabra de quien ya abrió cada hoja y
+miró cada foto; no se pasa sin haberlo hecho."""
 import csv, datetime, os, re, sys
 from collections import Counter
 
@@ -29,6 +34,13 @@ for line in open(LOTE, encoding="utf-8"):
             print("falta descargar:", cells[2])
 assert len(set(mapping.values())) == len(mapping), "target repetido"
 lote_n = re.search(r"(\d+)", os.path.basename(LOTE)).group(1)
+
+if not DRY and mapping and "--fotos-revisadas" not in sys.argv:
+    import subprocess
+    subprocess.run([sys.executable, "scripts/agent/fotos_check.py", "archivos"] + [f"blog-photos/{p}.jpg" for p in mapping])
+    sys.exit("\nNO SE APLICÓ NADA. Abre cada hoja y mira cada foto contra la sección \"Fotos\" de "
+             "agente-landing/00-memoria/reglas.md. Saca del lote las que no pasen y vuelve a correr con "
+             "--apply --fotos-revisadas.")
 
 # Formatos de "Reemplaza a":
 #   shutterstock_123 / istock_123 / getty_123  -> cualquier archivo con ese ID de stock
