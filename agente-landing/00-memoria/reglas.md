@@ -31,6 +31,7 @@ Tener licencia no basta: la foto también tiene que ser apropiada para una marca
 - Dudosas. No son bandera roja, pero no las decide Marina: pregunta en Slack con "❓ *Necesito tu decisión*" antes de usarlas. Lactancia con mucha piel a la vista, embarazada en ropa interior, adulto sin camisa en piel con piel, bebé desnudo en el baño. En la duda entre dudosa y bandera roja, es bandera roja.
 - Temas delicados (cesárea, posparto, lactancia, extracción de leche, destete, intimidad en el embarazo, suelo pélvico): la foto correcta es clínica o familiar (mamá con su bebé, cama de hospital, consulta, o el objeto: la bomba, el biberón). Nunca una mujer sola posando.
 - Solo fotos con licencia: las de Envato de la suscripción de Kinedu o las propias de Kinedu, registradas en `scripts/imagenes/registro-covers.csv`. Marina no baja fotos de internet ni las genera.
+- Una foto que se cambia lleva nombre de archivo nuevo (por ejemplo `-v2`) y las páginas apuntan al nuevo. El sitio le dice al navegador que guarde las imágenes un año (`immutable`): con el mismo nombre, quien ya la vio sigue viendo la vieja.
 - La Guardia mira todos los días las fotos que cambiaron en main, las haya subido quien las haya subido. Cambiar una foto sigue necesitando "dale" explícito.
 
 ## Decisiones de Regina (vigentes)
