@@ -2,7 +2,7 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-21 13:48.
+Última actualización: 2026-12-23 17:25.
 
 
 ## Semana del 2026-12-21
@@ -17,6 +17,10 @@ Registro único de lo que hace el agente de la landing. Generado desde `bitacora
 - 🔧 **2026-12-21-04** · Contenido · Publicados balbuciar PT, maternal ES y 2 años ES  _(Implementador)_
   - _estado: publicado · commit 8af20bb · medir: 2027-01-18 · ⏳ por medir_
   - Reescrituras aprobadas con va de Paola, misma URL, fechas originales, Actualizado 21-dic. Esperado +70 a 85 clics por mes en conjunto.
+- 🔧 **2026-12-23-01** · Proceso · Revisión de fotos: se miran antes de publicarse y la Guardia las revisa a diario  _(Claude)_
+  - _estado: publicado · commit e379a9f · medir: 2027-01-23 · ⏳ por medir_
+  - El 23-dic se retiró una foto inapropiada de 3 portadas de cesárea (en vivo desde el 19-oct, lote elegido por palabras de búsqueda) y otras dos de 16 portadas de lactancia. Regla nueva Fotos en reglas.md con banderas rojas; scripts/agent/fotos_check.py arma hojas de contacto; paso 7 diario de la Guardia; el Implementador mira las fotos de cada página; reemplazar_covers.py no aplica sin --fotos-revisadas. Resultado esperado: ninguna foto inapropiada dura más de un día en vivo.
+- 💡 **2026-12-23-02** · Fotos · Ninguna foto se publica sin abrirla y mirarla (fotos_check.py). Nunca se elige p  _(Marina)_
 
 ## Semana del 2026-12-14
 
