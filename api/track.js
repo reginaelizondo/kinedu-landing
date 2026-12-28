@@ -5,6 +5,13 @@ const { supabase, upstash } = require('./_store');
 // (Los buscadores ejecutan JS y disparan el beacon; sin esto inflan las vistas tras cada deploy.)
 const BOT_RE = /bot\b|bot\/|crawl|spider|slurp|bingpreview|googlebot|bingbot|yandex|baidu|duckduck|applebot|facebookexternalhit|facebot|twitterbot|linkedinbot|whatsapp|telegram|slack|discord|embedly|pinterest|redditbot|ahrefs|semrush|mj12|dotbot|petalbot|bytespider|gptbot|ccbot|claudebot|anthropic|perplexity|amazonbot|headless|phantom|puppeteer|playwright|selenium|lighthouse|pagespeed|gtmetrix|pingdom|uptimerobot|curl|wget|python-requests|python-httpx|axios|node-fetch|go-http-client|java\/|okhttp|libwww|httpclient|scrapy|monitor/i;
 
+// Motor de IA de un referrer (chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com, claude.ai).
+const AI_HOSTS = [[/(^|\.)(chatgpt\.com|chat\.openai\.com)$/i, 'chatgpt'], [/(^|\.)perplexity\.ai$/i, 'perplexity'], [/^gemini\.google\.com$/i, 'gemini'], [/^copilot\.microsoft\.com$/i, 'copilot'], [/^claude\.ai$/i, 'claude']];
+function aiEngine(referrer) {
+  if (!referrer) return null;
+  try { const h = new URL(referrer).hostname; const m = AI_HOSTS.find(([re]) => re.test(h)); return m ? m[1] : null; } catch (e) { return null; }
+}
+
 // Traduce un evento del beacon a contadores (kind, key). Misma semántica que las claves analytics:* de Redis.
 function itemsFor(body, date) {
   const page = body.page || '/';
@@ -45,6 +52,14 @@ function itemsFor(body, date) {
   // 'utm' con clave source|campaign|page, para ver en /analytics cuántos entraron a /gift desde un correo.
   // Solo en pageview (no en conversion, que también suma pv) para contar una vez por llegada.
   if (event === 'pageview' && body._utm && body._utm.source) add('utm', `${body._utm.source}|${body._utm.campaign || ''}|${page}`);
+  // Tráfico de IA (28-dic-2026, dale 3 de Paola): una llegada cuyo referrer es un asistente de IA se
+  // cuenta aparte en 'utm' como ref_ai|<motor>|<página> (conversiones: <motor>-conv), sin tocar vistas ni
+  // conversiones. Así /api/stats (topUtm) separa ChatGPT, Perplexity, Gemini y Copilot del resto.
+  const ai = aiEngine(body.referrer);
+  if (ai && !(body._utm && body._utm.source)) {
+    if (event === 'pageview') add('utm', `ref_ai|${ai}|${page}`);
+    else if (event === 'conversion') add('utm', `ref_ai|${ai}-conv|${page}`);
+  }
   return { items, countsAsVisit: true };
 }
 
@@ -134,3 +149,4 @@ module.exports = async function handler(req, res) {
 module.exports.itemsFor = itemsFor;
 module.exports.utmOf = utmOf;
 module.exports.isSelfReferral = isSelfReferral;
+module.exports.aiEngine = aiEngine;
