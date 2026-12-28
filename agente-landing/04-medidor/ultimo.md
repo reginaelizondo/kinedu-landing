@@ -1,33 +1,34 @@
-# Medición · lunes 21 de diciembre de 2026
+# Medición · lunes 28 de diciembre de 2026
 
-Fuente: `weekly-2026-12-21.json` (generado hoy, sin errores) contra `weekly-2026-12-14.json`. Sitio 7 d, Gift, Masterclasses y Webpromo 14 d, Google 28 d (21-nov al 18-dic contra 24-oct al 20-nov). No hay pruebas "hero" ni "blog"; las vivas son gift, homegift y menu (B fijo).
+Fuente: `weekly-2026-12-28.json` (corrido hoy, sin errores) contra `weekly-2026-12-21.json`. Sitio 7 d, Gift, Masterclasses y Webpromo 14 d, Google 28 d (28-nov al 25-dic contra 31-oct al 27-nov). Los datos de la semana pasada se reexpresan un poco (vistas previas 5,438, no 5,148).
 
 ## A/B vivos
-- **Gift, botón del hero (desde 30-nov, 3 semanas).** Esta semana A 6.9% (5/72) vs B 21.3% (10/47), **+206%, p 0.02**. Acumulado: A 6.7% (18/268) vs B 15.3% (29/190), **+127%, p 0.003**. Por idioma esta semana: EN A 4/37 vs B 7/34, ES A 0/17 vs B 2/6, PT A 1/18 vs B 1/7.
-- Muestra: la variante menor tiene 190 de 1,000 vistas, faltan ~810. La campaña bajó de 116 a 72 vistas por semana: no se llega. **No se declara ganadora por regla**, pero B no pierde en ningún idioma y la diferencia es sólida.
-- Es clic a checkout, no venta. Gift 14 d: checkouts iniciados 9 (13), pagadas 8 (10). Sin tráfico para ver ventas por variante.
-- **Instrucción al Implementador (solo con "dale 1" de Paola, aún sin dar):** fijar B en el hero de Gift y en la barra móvil: quitar el reparto y dejar la versión B en gift.html, es/gift.html y pt/gift.html. Cerrar la bitácora como "sin ganadora formal por muestra".
-- **Franja de Gift en el home (homegift, desde 8-dic, 13 d).** A 2,726 vistas, B 2,616. Clics a la franja: **6 en B (0.23%)**, 0 en A (no tiene franja). EN 2, ES 4, PT 0. Llegadas a Gift por `utm_source=home-band`: 5. Compras atribuidas a la franja: 0 visibles. Supera 1,000 vistas y 7 días, pero **no se puede declarar ganadora**: la métrica de la prueba (CVR del home por variante) no existe, porque Hero Try Free y badges no llevan la variante (era la rec. 3 del 14-dic, sin "dale").
-- **Instrucción al Implementador:** nada nuevo sin "dale". Opción sin riesgo para el 4-ene: quitar B (apagar la franja) si Paola no da "dale 3", porque 6 clics en 2,616 vistas no justifican ocupar el home y no hay forma de medir el costo.
-- Menú móvil (B fijo): 238 vistas, 62 clics (**26.1%**; esperado 32%, antes 25.7%). Cerrado.
-- Webpromo landing-kinedu (14 d): llegaron 437 (486, -10%), correos 95 (114, **-17%**), iniciaron 25 (26), pagadas **4 (6, -33%)**, ingreso **$314.50 ($477.30, -34%)**. De 437 que llegan, 4 pagan (0.9%). Un clic no es una venta. Sin `utm_source=blog` ni `home-band` en el JSON de Web Promos.
+- No hay pruebas "hero" ni "blog". Solo hay datos de herobtn y herocopy con 1 vista: cerradas. Vivas: homegift. Gift y menú ya tienen B fijo.
+- **Franja de Gift en el home (homegift, desde 8-dic, 20 d).** A 5,115 vistas, B 4,960. Clics a la franja: **7 en B (0.14%)**, 0 en A. EN 4, ES 3, PT 0 (PT tiene 2,003 vistas en B y cero clics). Hace 7 días eran 6 clics en 2,616 vistas: **1 clic nuevo en ~2,300 vistas**. Llegadas a Gift por `utm_source=home-band`: 3 esta semana. Sin compras atribuibles.
+- Pasa 1,000 vistas por variante y 7 días, pero **no se puede declarar ganadora**: la métrica de la prueba (CVR del home por variante) no existe, porque Hero Try Free y los badges no llevan la variante (rec. 3 del 14-dic, sin "dale").
+- **Instrucción al Implementador:** quitar B (apagar la franja homegift en index, es/index y pt/index, dejar la versión A) el 4-ene, salvo que Paola dé "dale" a medir por variante. 7 clics en 4,960 vistas no justifican ocupar el home. Un clic no es una venta: 0 ventas visibles.
+- Gift hero (B fijo desde 21-dic, 0ea029c). Tras fijarse llegan 100 vistas a B y 17 clics al checkout (17.0%), A 32 vistas y 3 clics (9.4%) de antes del cambio. Cerrada sin ganadora formal por muestra. Lectura final el 4-ene: Gift 14 d, pagadas 7 (8), iniciados 8 (9).
+- Menú móvil (B fijo): 1,552 vistas, 312 clics (**20.1%**): EN 26.1% (62/238), ES 20.9% (98/469), PT 18.0% (152/845). Antes 32% esperado. Cerrado; PT y ES, que son los que más entran, rinden menos que EN.
 
 ## Recomendaciones de la semana pasada
-- Estratega 14-dic 1 (fijar B en Gift): **no se hizo**. Paola pidió explicación en el hilo, sin "dale". Los datos mejoraron (p 0.003).
-- Estratega 14-dic 2 (PT atividades-bebe-3-meses): **no se hizo**, sin "dale". La página cayó a 46 clics (72), posición 4.4: el problema sigue.
-- Estratega 14-dic 3 (variante en clics del home): **no se hizo**, sin "dale". Sigue sin guardrail.
-- Investigador 17-dic (balbuciar PT, maternal ES, 2 años ES): **hechas hasta preview** el 18-dic, esperan "va". `es/blog/actividades-maternal` sigue perdiendo (38 clics menos en 28 d).
-- Lecturas del 21-dic: PT atividades-criancas-1-ano **77 clics (80, -4%)**, PT atividades-sobre-animais **15 (63, -76%)**; el control atividades-maternal cae **70 (127, -45%)**. Sin efecto atribuible de las metas. Nodriza ES 26 (42). Calculadora ES 22 (55). El blog total bajó 20% (3,812 vs 4,760 clics): esto es tendencia del blog, no de cada cambio.
+- Estratega 21-dic 1 (Gift B fijo): **se hizo** (21-dic, 0ea029c). Gift 20.0% por vista (17%).
+- Estratega 21-dic 2 (PT atividades-bebe-3-meses): **se hizo** el 21-dic. 35 clics (66), pos 4.8. Ventana de Search Console aún sin cerrar, lectura 18-ene.
+- Estratega 21-dic 3 (PT bebe-dorme-de-boca-aberta): **se hizo** el 21-dic. 56 clics (118), pos 3.7 (3.5). Pierde clics con posición estable: es CTR. Lectura 18-ene.
+- Investigador 17-dic (balbuciar, maternal ES, 2 años ES): **publicadas** el 21-dic. `es/actividades-maternal` 20 clics (65). Lectura 18-ene.
+- Investigador 24-dic (formas geométricas PT, carrinho PT, nodriza ES): **no se hizo**, sin "va". Nodriza ES 22 clics (38).
+- Blog: clics **3,095 (4,671, -34%)**. Es tendencia del blog; sin efecto atribuible de ningún cambio.
 
 ## Semana vs semana (cambios > 15% en negritas)
-- Sitio: vistas **5,148 (9,420, -45%)**, únicos **1,702 (2,030, -16%)**, conversiones **199 (257, -23%)**, CVR 11.7% (12.7%). Sin Gift: 5,076 vistas y **3.68% por vista (2.52%, +46%)**: el CVR se recuperó. Hero Try Free **115 (162, -29%)**, App Store 82 (91), Google Play 55 (57). Contact us abierto 42 (49).
-- Google 28 d: clics **5,771 (6,999, -18%)**, impresiones 1.10M (1.20M, -8%), posición **11.2 (9.3)**, CTR 0.52% (0.59%). Clics diarios: 1,162 esta semana contra 1,431 la anterior (-19%). Home -114 y /es -181. Bing 451 (564, **-20%**).
-- Gift 14 d: vistas al checkout 852 (960, -11%), iniciados **9 (13, -31%)**, pagadas **8 (10, -20%)**.
-- Masterclasses 14 d: visitors 818 (849), classViews 651 (660), checkoutsStarted **7 (12, -42%)**, purchases 2 (3), revenue **$61.52 ($99.73, -38%)**; 1 reembolso de $29.99.
-- Assessment: completados 196 (193, +2%), compras 100 (100), cuentas 286 (277). Webpromo assessment-landing: llegaron 34 (35), correos 2 (4), pagadas 0.
-- chatgpt.com mandó 69 vistas esta semana (114 al home EN la anterior).
+- Sitio: vistas **11,741 (5,438, +116%)**, únicos **2,334 (1,764, +32%)**, conversiones **701 (217, +223%)**, CVR 30.0% (12.3%). Sin Gift: 11,651 vistas, **5.86% por vista (3.79%, +55%)**. Gift 90 vistas (83), 18 conversiones, 20.0% por vista.
+- **Pico de marca el 22 y 23-dic:** Google dio 2,288 y 1,072 clics (normal: 110 a 210 al día). La consulta "kinedu" sube de 1,117 a **2,960** clics; /pt +1,765 y /es +742. Vistas /pt 4,320, / 3,896, /es 2,522. La causa no está en los datos (puede ser prensa, TV o redes); sin confirmar.
+- CTAs: Hero Try Free **173 (115, +50%)**, Google Play **136 (55, +147%)**, App Store **122 (82, +49%)**, Contact us abierto **226 (42)**, enviado 64 (15). El salto de Contact us no tiene explicación; revisar que no sea ruido.
+- Google 28 d: clics **8,102 (6,981, +16%)**, impresiones **1.03M (1.20M, -14%)**, posición **12.8 (9.4)**, CTR 0.78% (0.58%). Sin los 2 días del pico: ~4,740 clics, **-32%**. Bing 479 (573, **-16%**).
+- Gift 14 d: vistas al checkout 796 (852), iniciados 8 (9), pagadas 7 (8), nuevos usuarios 7.
+- Masterclasses 14 d: visitors 819 (818), classViews 617 (651), checkoutsStarted **2 (7, -71%)**, purchases **1 (2, -50%)**, revenue **$31.69 ($61.52, -48%)**. Afiliados: 8,524 clics, 4 ventas, $96.67.
+- Assessment: completados 202 (196), compras 100 (100), cuentas **406 (286, +42%)**. Webpromo assessment-landing: llegaron 37, correos 1, pagadas 0.
+- Webpromo landing-kinedu 14 d: llegaron **1,000 (437, +129%)**, correos 110 (95, +16%), iniciaron **32 (25, +28%)**, pagadas **7 (4, +75%)**, ingreso **$507.19 ($314.50, +61%)**. De 1,000 que llegan, 7 pagan (0.7%). Sin `utm_source=blog` en el JSON.
 
 ## Alertas
-- **Google bajó en todo**: clics -18%, posición 1.9 más abajo, home y /es pierden 295 clics. No hay cambio del sitio que lo explique; puede ser estacional (Navidad), sin confirmar. Que el Investigador revise home y /es en Search Console.
-- Vistas -45% con únicos -16%: la semana pasada tenía más páginas por visita (4.6 contra 3.0). Causa sin confirmar; sin acción.
-- Gift lleva 3 semanas sin tráfico suficiente: el "dale 1" ya, cada semana de espera deja a la mitad en la versión peor.
+- El pico de marca duplicó vistas y conversiones del sitio pero **no las ventas**: masterclasses y Gift siguen planos o abajo. Leer las conversiones del sitio de esta semana con cuidado.
+- Sin el pico, Google va **-32%** y la posición pasó de 9.4 a 12.8 (el 16-dic bajó de 11 a 16 y llegó a 24.5 el 24-dic). El Investigador debe revisar si hubo una actualización de Google; sin confirmar.
+- Contact us abierto 226 (42): validar que no sea bot antes de leerlo como interés.
