@@ -2,8 +2,23 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-28 10:20.
+Última actualización: 2026-12-28 11:03.
 
+
+## Semana del 2026-12-28
+
+- 🔧 **2026-12-28-01** · Landing · Home: franja de Gift cerrada, A fijo  _(Implementador)_
+  - _estado: publicado · commit 61572288 · medir: 2027-01-04 · ⏳ por medir_
+  - Se quitan franja, CSS y script A/B homegift en index, es/index y pt/index. 7 clics en 4,960 vistas. Se mide Gift Checkout (1 year) y vistas a /gift en 7 d.
+- 🔧 **2026-12-28-02** · SEO · PT atividades-maternal y ES nodriza: title, meta y respuesta rápida  _(Implementador)_
+  - _estado: publicado · commit 61572288 · medir: 2027-01-25 · ⏳ por medir_
+  - Maternal 119 a 49 clics con pos 6.6; nodriza 25,626 impresiones con CTR 0.10%. Search Console 28 d con control.
+- 🔧 **2026-12-28-03** · Infra · track.js marca tráfico de IA (ref_ai)  _(Implementador)_
+  - _estado: publicado · commit 61572288 · medir: 2027-01-04 · ⏳ por medir_
+  - utm ref_ai|motor|página para chatgpt, perplexity, gemini, copilot y claude; sin tocar vistas ni conversiones.
+- 🔧 **2026-12-28-04** · Contenido · Previews PT carrinho sentado y formas geométricas  _(Implementador)_
+  - _estado: preview · commit e4965f2e · medir: 2027-01-25 · ⏳ por medir_
+  - Reescrituras noindex sin enlazar, esperan va de Paola.
 
 ## Semana del 2026-12-21
 
