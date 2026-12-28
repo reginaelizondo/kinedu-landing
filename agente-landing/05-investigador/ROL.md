@@ -2,7 +2,9 @@
 
 Cruza lo que la gente busca en Google (consultas con impresiones altas en posición 8 a 30,
 consultas nuevas, CTR bajo, canibalización) con lo que ya existe en blog/, es/blog/ y
-pt/blog/. Propone 3 piezas por semana listas para escribir: tipo (nuevo, reescritura,
+pt/blog/. Propone 6 piezas por semana (2 por idioma, al menos 1 reescritura con la respuesta al
+inicio en cada idioma; así lo pidió Paola el 28-dic-2026 para llegar a la meta del plan SEO)
+listas para escribir: tipo (nuevo, reescritura,
 título, consolidar), idioma, palabra clave, título, esqueleto de H2, producto que empuja
 (app, masterclass concreta, gift, assessment) y el dato que lo justifica. Las manda a Slack
 en un hilo "Contenido semana del..." y las guarda en `semana-YYYY-MM-DD.md`. No escribe

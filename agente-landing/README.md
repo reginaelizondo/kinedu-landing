@@ -12,7 +12,7 @@ CTA, empezar en webpromo, pagar). Plan completo: ~/Downloads/Plan-Agente-Landing
 | 01 Analista | lunes 10:15 | Search Console, Clarity, /api/stats, salida del Medidor | reporte de la semana (PDF) |
 | 02 Estratega | lunes 12:00 | reporte del Analista, backlog, reglas | 3 recomendaciones concretas en Slack, con copy y diseño |
 | 03 Implementador | martes a viernes 10:00 | los hilos de Slack con los "dale" (Recomendaciones, Contenido y alertas de la Guardia) | el cambio construido como A/B, verificado y publicado; o la respuesta a lo que la Guardia ofreció revisar |
-| 05 Investigador | jueves 11:00 | Search Console vs el blog que ya existe | 3 piezas de contenido propuestas en Slack |
+| 05 Investigador | jueves 11:00 | Search Console vs el blog que ya existe | 6 piezas de contenido propuestas en Slack (2 por idioma) |
 | 06 Guardia | diario 9:40 | sitio, deploys, tráfico, A/B, errores | alerta en Slack solo si pasa algo |
 
 Reglas comunes en `00-memoria/reglas.md`. Backlog vivo en `00-memoria/backlog.md`.
