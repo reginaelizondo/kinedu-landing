@@ -12,6 +12,8 @@ que el sitio usa tiene que estar en una de dos listas, y si no está, falla.
        sitio      imagen de diseño del sitio (retratos de expertas, logos, tarjetas og)
        libro      portada de un libro que el artículo reseña
        externa    imagen servida desde otro dominio (URL exacta)
+       envato     foto de Envato (cuenta de Kinedu) que vive fuera de covers/; la nota trae el
+                  código de licencia y el PDF está en Drive (licencias Envato/)
        pendiente  DEUDA: está en el sitio pero falta su certificado. Esta lista solo se achica.
 
 Una imagen se agrega a fotos-permitidas.csv solo después de ABRIRLA Y MIRARLA (nunca por el
