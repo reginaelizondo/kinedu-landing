@@ -2,7 +2,7 @@
 
 Registro único de lo que hace el agente de la landing. Generado desde `bitacora.jsonl` (no editar a mano; usar `scripts/agent/bitacora.py`).
 
-Última actualización: 2026-12-28 11:03.
+Última actualización: 2026-12-28 11:56.
 
 
 ## Semana del 2026-12-28
@@ -19,6 +19,9 @@ Registro único de lo que hace el agente de la landing. Generado desde `bitacora
 - 🔧 **2026-12-28-04** · Contenido · Previews PT carrinho sentado y formas geométricas  _(Implementador)_
   - _estado: preview · commit e4965f2e · medir: 2027-01-25 · ⏳ por medir_
   - Reescrituras noindex sin enlazar, esperan va de Paola.
+- 🔧 **2026-12-28-05** · Contenido · PT carrinho sentado y PT formas geométricas publicadas (va de Paola)  _(Implementador)_
+  - _estado: publicado · commit 18267296 · medir: 2027-01-25 · ⏳ por medir_
+  - Reescrituras con Resposta rápida, tabla por idade y FAQ; misma URL, datePublished conservado. Esperado: más clics y CTR en Search Console 28 d
 
 ## Semana del 2026-12-21
 
